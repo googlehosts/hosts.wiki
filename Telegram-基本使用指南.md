@@ -1,9 +1,10 @@
 [t-me-link]: https://t.me/socks?server=23.95.9.4&port=2333
+[telegram-badge]: https://img.shields.io/badge/Google%20Hosts-Telegram-brightgreen.svg?style=flat-square
 [telegram-group-link]: https://t.me/googlehosts
 最终更新于2017年12月27日
 
-_本指南以官方 Android 应用及其衍生的开源版为例。_
-如有任何问题，请联系本项目客服人员 [@lrinQVQ](https://t.me/lrinQVQ)（Telegram/GitHub 同号）。
+_本指南以官方 Android 应用及其衍生的开源版为例。_<br>
+此处提供的公益 SOCKS5 代理由 @lrinQVQ 维护（[Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)），只能用于访问 Telegram，无法用于访问其他服务（服务器已作出限制）。
 
 # 我已经在使用 Telegram（a.k.a. tl;dr）
 
@@ -32,11 +33,17 @@ _本指南以官方 Android 应用及其衍生的开源版为例。_
    如有条件，您应当使用一个不含实名信息的虚拟号码（例如 Google Voice）。
 6. 等待 Telegram 自动完成手机号码验证。<br>
    如果您在此时接到一个国外来电，请**不要**接听，Telegram 会自动处理；<br>
-   如果您收到了短信，且 Telegram 没有自动填写，则您需要手动输入收到的验证码。<br>
+   如果您收到了短信，且 Telegram 没有自动提交，则您需要手动输入收到的验证码。<br>
    如果长时间未接到来电/收到短信，Telegram 会在 2 分钟后自动切换验证方式。
 7. 填写您的显示名。<br>
-   **除非必要，否则请不要填写真实姓名。** 第二栏的“Last name”是可选项。
-8. （可选）切换界面语言至简体中文
+   **除非必要，否则请不要填写真实姓名。** 第二栏的“Last name”是可选项。<br>
+   此步完成后，您就已经完成了 Telegram 的注册。
+
+## 其他
+- 本项目的官方 Telegram 群组<br>
+  点击[![telegram-badge]][telegram-group-link]加入本项目官方群组。<br>
+  您也可以在[本项目的 README](https://github.com/googlehosts/hosts/blob/master/README.md) 处找到链接。
+- 切换界面语言至简体中文
    1. [点击这里](https://t.me/zh_CN)进入“Telegram-zh_CN 简体中文语言包”频道。
    2. 往上翻历史消息，找到最近一次发布的本地化文件，按提示操作即可。
-9. [点击这里][telegram-group-link]加入本项目官方群。
+
