@@ -52,7 +52,7 @@
 
 ## 其他
 - 本项目的官方 Telegram 群组<br>
-  点击[![telegram-badge]][telegram-group-link]加入本项目官方群组。<br>
+  点击 [![telegram-badge]][telegram-group-link] 加入本项目官方群组。<br>
   您也可以在[本项目的 README](https://github.com/googlehosts/hosts/blob/master/README.md) 处找到链接。
 - 切换界面语言至简体中文
    1. [点击这里](https://t.me/zh_CN)进入“Telegram-zh_CN 简体中文语言包”频道。
