@@ -2,33 +2,37 @@
 [socks5-2]: https://t.me/socks?server=23.95.44.53&port=2333
 [telegram-badge]: https://img.shields.io/badge/Google%20Hosts-Telegram-brightgreen.svg?style=flat-square
 [telegram-group-link]: https://t.me/googlehosts
-最终更新于2017年12月27日
-
-_本指南以官方 Android 应用及其衍生的开源版为例。_<br>
+最终更新于2017年12月28日
 
 # 公益 SOCKS5 代理（a.k.a. tl;dr）
 
 此处提供的公益 SOCKS5 代理由 @lrinQVQ 维护（[Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)），**只能用于访问 Telegram**，无法用于访问其他服务（服务器已作出限制）。<br>
-如果您已经在使用 Telegram，您也可以在“设置”（Settings）→“数据和存储”（Data and Storage）→“代理设置”（Proxy Settings）中手动设置。请记得勾选“使用代理服务器”（Use proxy settings）。
+如果您已经在使用 Telegram，您也可以：
+- Android 版：在“设置”（Settings）→“数据和存储”（Data and Storage）→“代理设置”（Proxy Settings）中手动设置。请记得勾选“使用代理服务器”（Use proxy settings）。
+- 桌面版：在左上角菜单→“设置”（Settings）→点击“高级设置”（Advanced Settings）下的“连接类型”（Connection type）右侧的链接→选中“通过 SOCKS5 代理”（TCP with custom socks5-proxy），然后按照下方信息手动设置。
 
 ### 第一组配置
 [点此自动设置][socks5-1]
-> 服务器（Server）：23.95.9.4<br>
+> 服务器/服务器地址（Server/Hostname）：23.95.9.4<br>
   端口（Port）：2333
 
 ### 第二组配置
 [点此自动设置][socks5-2]
-> 服务器（Server）：23.95.44.53<br>
+> 服务器/服务器地址（Server/Hostname）：23.95.44.53<br>
   端口（Port）：2333
 
 # 我是第一次使用 Telegram
 
 ## 安装
+### Android 版
 如果您有条件，您应当[前往 Google Play 下载官方 Android 应用](https://play.google.com/store/apps/details?id=org.telegram.messenger)。<br>
 如果您无法访问 Google Play，您也可以选择[前往 F-Droid 下载开源版](https://f-droid.org/packages/org.telegram.messenger/)。<br>
 请注意，**开源版并非由 Telegram 官方开发组维护**，[且在某些功能上会有些许的不同](https://github.com/Telegram-FOSS-Team/Telegram-FOSS/blob/master/README.md#changes)。**两个版本互不兼容**，需要卸载重装。
+### 桌面版
+请前往 [Telegram 官网](https://desktop.telegram.org/)下载。
 
 ## 注册
+### Android 版
 1. 启动 Telegram，然后点击“START MESSAGING”跳过欢迎界面。
 2. Telegram 此时会请求电话和短信权限以便自动完成手机号码验证。点击“允许”即可。
 3. [点击上文中任意一个“点此自动设置”链接](#%E5%85%AC%E7%9B%8A-socks5-%E4%BB%A3%E7%90%86aka-tldr)，并点击“ENABLE”确认启用代理。
@@ -43,6 +47,8 @@ _本指南以官方 Android 应用及其衍生的开源版为例。_<br>
 7. 填写您的显示名。<br>
    **除非必要，否则请不要填写真实姓名。** 第二栏的“Last name”是可选项。<br>
    此步完成后，您就已经完成了 Telegram 的注册。
+### 桌面版
+流程与 Android 版大致相同。设置 SOCKS5 代理的方法是：在第 1 步之后，点击右上角的“SETTINGS”，再点击“Advanced Settings”下“Connection type”右侧的链接，选中“TCP with custom socks5-proxy”选项，[然后按上文提供的信息对应输入即可](#%E5%85%AC%E7%9B%8A-socks5-%E4%BB%A3%E7%90%86aka-tldr)。
 
 ## 其他
 - 本项目的官方 Telegram 群组<br>
