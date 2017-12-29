@@ -3,7 +3,7 @@
 [socks5-3]: https://t.me/socks?server=107.174.205.58&port=2333
 [telegram-badge]: https://img.shields.io/badge/Google%20Hosts-Telegram-brightgreen.svg?style=flat-square
 [telegram-group-link]: https://t.me/googlehosts
-最终更新于2017年12月28日
+最终更新于2017年12月30日
 
 # 公益 SOCKS5 代理（a.k.a. tl;dr）
 
