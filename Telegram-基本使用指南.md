@@ -2,6 +2,7 @@
 [socks5-2]: https://t.me/socks?server=23.95.44.53&port=2333
 [socks5-3]: https://t.me/socks?server=107.174.205.58&port=2333
 [socks5-4]: https://t.me/socks?server=173.44.213.59&port=2333
+[socks5-5]: https://t.me/socks?server=107.174.203.60&port=2333
 [telegram-badge]: https://img.shields.io/badge/Google%20Hosts-Telegram-brightgreen.svg?style=flat-square
 [telegram-group-link]: https://t.me/googlehosts
 最终更新于2017年12月30日
@@ -31,6 +32,11 @@
 ### 第四组配置
 [点此自动设置][socks5-3]
 > 服务器/服务器地址（Server/Hostname）：173.44.213.59<br>
+  端口（Port）：2333
+
+### 第五组配置
+[点此自动设置][socks5-3]
+> 服务器/服务器地址（Server/Hostname）：107.174.203.60<br>
   端口（Port）：2333
 
 # 我是第一次使用 Telegram
