@@ -18,8 +18,8 @@
 ### 第一组配置
 [点此自动设置][socks5-1]
 > 服务器/服务器地址（Server/Hostname）：23.95.9.4<br>
-  端口（Port）：2333
-  用户名 (Username) :googlehosts
+> 端口（Port）：2333<br>
+> 用户名 (Username) :googlehosts<br>
   密码 (Password) :socks5
 
 ### 第二组配置
