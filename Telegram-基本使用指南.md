@@ -25,8 +25,8 @@
 ### 第二组配置
 [点此自动设置][socks5-2]
 > 服务器/服务器地址（Server/Hostname）：23.95.44.53<br>
-  端口（Port）：2333
-  用户名 (Username) :googlehosts
+> 端口（Port）：2333<br>
+> 用户名 (Username) :googlehosts<br>
   密码 (Password) :socks5
 
 ### 第三组配置
@@ -37,22 +37,22 @@
 ### 第四组配置
 [点此自动设置][socks5-4]
 > 服务器/服务器地址（Server/Hostname）：173.44.213.59<br>
-  端口（Port）：2333
-  用户名 (Username) :googlehosts
+> 端口（Port）：2333<br>
+> 用户名 (Username) :googlehosts<br>
   密码 (Password) :socks5
 
 ### 第五组配置
 [点此自动设置][socks5-5]
 > 服务器/服务器地址（Server/Hostname）：107.174.203.60<br>
-  端口（Port）：2333
-  用户名 (Username) :googlehosts
+> 端口（Port）：2333<br>
+> 用户名 (Username) :googlehosts<br>
   密码 (Password) :socks5
 
 ### 第六组配置
 [点此自动设置][socks5-6]
 > 服务器/服务器地址（Server/Hostname）：45.124.64.82<br>
-  端口（Port）：2333
-  用户名 (Username) :googlehosts
+> 端口（Port）：2333<br>
+> 用户名 (Username) :googlehosts<br>
   密码 (Password) :socks5
 
 # 我是第一次使用 Telegram
