@@ -5,7 +5,7 @@
 [socks5-5]: https://t.me/socks?server=107.174.203.60&port=2333
 [telegram-badge]: https://img.shields.io/badge/Google%20Hosts-Telegram-brightgreen.svg?style=flat-square
 [telegram-group-link]: https://t.me/googlehosts
-最终更新于2017年12月30日
+最终更新于2017年1月2日
 
 # 公益 SOCKS5 代理（a.k.a. tl;dr）
 
@@ -38,8 +38,6 @@
 [点此自动设置][socks5-5]
 > 服务器/服务器地址（Server/Hostname）：107.174.203.60<br>
   端口（Port）：2333
-
-QVQ说这是长期计划提供公开的最后一组服务器
 
 # 我是第一次使用 Telegram
 
