@@ -1,9 +1,9 @@
-[socks5-1]: https://t.me/socks?server=23.95.9.4&port=2333
-[socks5-2]: https://t.me/socks?server=23.95.44.53&port=2333
-[socks5-3]: https://t.me/socks?server=107.174.205.58&port=2333
-[socks5-4]: https://t.me/socks?server=173.44.213.59&port=2333
-[socks5-5]: https://t.me/socks?server=107.174.203.60&port=2333
-[socks5-6]: https://t.me/socks?server=45.124.64.82&port=2333
+[socks5-1]: https://t.me/socks?server=23.95.9.4&port=2333&user=googlehosts&pass=socks5
+[socks5-2]: https://t.me/socks?server=23.95.44.53&port=2333&user=googlehosts&pass=socks5
+[socks5-3]: https://t.me/socks?server=107.174.205.58&port=2333&user=googlehosts&pass=socks5
+[socks5-4]: https://t.me/socks?server=173.44.213.59&port=2333&user=googlehosts&pass=socks5
+[socks5-5]: https://t.me/socks?server=107.174.203.60&port=2333&user=googlehosts&pass=socks5
+[socks5-6]: https://t.me/socks?server=45.124.64.82&port=2333&user=googlehosts&pass=socks5
 [telegram-badge]: https://img.shields.io/badge/Google%20Hosts-Telegram-brightgreen.svg?style=flat-square
 [telegram-group-link]: https://t.me/googlehosts
 最终更新于2017年1月2日
