@@ -6,54 +6,61 @@
 [socks5-6]: https://t.me/socks?server=45.124.64.82&port=2333&user=googlehosts&pass=socks5
 [telegram-badge]: https://img.shields.io/badge/Google%20Hosts-Telegram-brightgreen.svg?style=flat-square
 [telegram-group-link]: https://t.me/googlehosts
-最终更新于2017年1月3日
+最终更新于2018年1月3日 / Last updated on Jan 3, 2018<br>
+如果您是第一次使用 Telegram，请[点此了解如何注册](#%E6%88%91%E6%98%AF%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BD%BF%E7%94%A8-telegram)。
 
-# 公益 SOCKS5 代理（a.k.a. tl;dr）
+# 公益 SOCKS5 代理 / Public SOCKS5 proxies
 
 此处提供的公益 SOCKS5 代理由 @lrinQVQ 维护（[Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)），**只能用于访问 Telegram**，无法用于访问其他服务（服务器已作出限制）。<br>
-如果您已经在使用 Telegram，您也可以：
-- Android 版：在“设置”（Settings）→“数据和存储”（Data and Storage）→“代理设置”（Proxy Settings）中手动设置。请记得勾选“使用代理服务器”（Use proxy settings）。
-- 桌面版：在左上角菜单→“设置”（Settings）→点击“高级设置”（Advanced Settings）下的“连接类型”（Connection type）右侧的链接→选中“通过 SOCKS5 代理”（TCP with custom socks5-proxy），然后按照下方信息手动设置。
+All SOCKS5 proxies provided here are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)); **they're only designed for Telegram** and are NOT for any other uses (server-side restrictions applied).<br>
+如果您已经在使用 Telegram，您也可以：<br>
+If you are already using Telegram, you can also:
+- Android 版：在“设置”（Settings）→“数据和存储”（Data and Storage）→“代理设置”（Proxy Settings）中手动设置。请记得勾选“使用代理服务器”（Use proxy settings）。<br>
+  Android version: set up manually at Settings → Data and Storage → Proxy Settings. Make sure you've checked "Use proxy settings".
+- 桌面版：左上角菜单→“设置”（Settings）→点击“高级设置”（Advanced Settings）下的“连接类型”（Connection type）右侧的链接→选中“通过 SOCKS5 代理”（TCP with custom socks5-proxy），然后按照下方信息手动设置。<br>
+  Desktop version: "Menu" button on the top-left → Settings → Click the link next to "Connection type" under "Advanced Settings" → Select "TCP with custom socks5-proxy", then set up with the information below accordingly.
 
-### 第一组配置
-[点此自动设置][socks5-1]
+### 第一组配置 Server 1
+[点此自动设置 Click here to configure automatically][socks5-1]
 > 服务器/服务器地址（Server/Hostname）：23.95.9.4<br>
-> 端口（Port）：2333<br>
-> 用户名 (Username) :googlehosts<br>
-  密码 (Password) :socks5
+  端口（Port）：2333<br>
+  用户名（Username）：googlehosts<br>
+  密码（Password）：socks5
 
-### 第二组配置
-[点此自动设置][socks5-2]
+### 第二组配置 Server 2
+[点此自动设置 Click here to configure automatically][socks5-2]
 > 服务器/服务器地址（Server/Hostname）：23.95.44.53<br>
-> 端口（Port）：2333<br>
-> 用户名 (Username) :googlehosts<br>
-  密码 (Password) :socks5
+  端口（Port）：2333<br>
+  用户名（Username）：googlehosts<br>
+  密码（Password）：socks5
 
-### 第三组配置
-[点此自动设置][socks5-3]
+### 第三组配置 Server 3
+**这台服务器将会在晚些时候更新配置。请使用其他服务器。**<br>
+**We'll perform an upgrade to this server later today. Please use other servers instead.**<br>
+[点此自动设置 Click here to configure automatically][socks5-3]
 > 服务器/服务器地址（Server/Hostname）：107.174.205.58<br>
   端口（Port）：2333
 
-### 第四组配置
-[点此自动设置][socks5-4]
+### 第四组配置 Server 4
+[点此自动设置 Click here to configure automatically][socks5-4]
 > 服务器/服务器地址（Server/Hostname）：173.44.213.59<br>
-> 端口（Port）：2333<br>
-> 用户名 (Username) :googlehosts<br>
-  密码 (Password) :socks5
+  端口（Port）：2333<br>
+  用户名（Username）：googlehosts<br>
+  密码（Password）：socks5
 
-### 第五组配置
-[点此自动设置][socks5-5]
+### 第五组配置 Server 5
+[点此自动设置 Click here to configure automatically][socks5-5]
 > 服务器/服务器地址（Server/Hostname）：107.174.203.60<br>
-> 端口（Port）：2333<br>
-> 用户名 (Username) :googlehosts<br>
-  密码 (Password) :socks5
+  端口（Port）：2333<br>
+  用户名（Username）：googlehosts<br>
+  密码（Password）：socks5
 
-### 第六组配置
-[点此自动设置][socks5-6]
+### 第六组配置 Server 6
+[点此自动设置 Click here to configure automatically][socks5-6]
 > 服务器/服务器地址（Server/Hostname）：45.124.64.82<br>
-> 端口（Port）：2333<br>
-> 用户名 (Username) :googlehosts<br>
-  密码 (Password) :socks5
+  端口（Port）：2333<br>
+  用户名（Username）：googlehosts<br>
+  密码（Password）：socks5
 
 # 我是第一次使用 Telegram
 
@@ -69,7 +76,7 @@
 ### Android 版
 1. 启动 Telegram，然后点击“START MESSAGING”跳过欢迎界面。
 2. Telegram 此时会请求电话和短信权限以便自动完成手机号码验证。点击“允许”即可。
-3. [点击上文中任意一个“点此自动设置”链接](#%E5%85%AC%E7%9B%8A-socks5-%E4%BB%A3%E7%90%86aka-tldr)，并点击“ENABLE”确认启用代理。
+3. [点击上文中任意一个“点此自动设置 Click here to configure automatically”链接](#%E5%85%AC%E7%9B%8A-socks5-%E4%BB%A3%E7%90%86aka-tldr)，并点击“ENABLE”确认启用代理。
 4. 开关一次飞行模式。<br>
    当上方显示“Your phone”时，即代表您已成功连接。
 5. 输入您的手机号码，然后点击“✔️”继续。<br>
