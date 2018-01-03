@@ -76,7 +76,7 @@ If you are already using Telegram, you can also:
 ### Android 版
 1. 启动 Telegram，然后点击“START MESSAGING”跳过欢迎界面。
 2. Telegram 此时会请求电话和短信权限以便自动完成手机号码验证。点击“允许”即可。
-3. [点击上文中任意一个“点此自动设置 Click here to configure automatically”链接](#%E5%85%AC%E7%9B%8A-socks5-%E4%BB%A3%E7%90%86aka-tldr)，并点击“ENABLE”确认启用代理。
+3. [点击上文中任意一个“点此自动设置”链接](#%E5%85%AC%E7%9B%8A-socks5-%E4%BB%A3%E7%90%86aka-tldr)，并点击“ENABLE”确认启用代理。
 4. 开关一次飞行模式。<br>
    当上方显示“Your phone”时，即代表您已成功连接。
 5. 输入您的手机号码，然后点击“✔️”继续。<br>
