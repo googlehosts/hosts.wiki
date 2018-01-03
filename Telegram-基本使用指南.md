@@ -9,7 +9,7 @@
 最终更新于2018年1月3日 / Last updated on Jan 3, 2018<br>
 如果您是第一次使用 Telegram，请[点此了解如何注册](#%E6%88%91%E6%98%AF%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BD%BF%E7%94%A8-telegram)。
 
-# 公益 SOCKS5 代理 / Public SOCKS5 proxies
+# 公益 SOCKS5 代理 / Public SOCKS5 Proxies
 
 此处提供的公益 SOCKS5 代理由 @lrinQVQ 维护（[Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)），**只能用于访问 Telegram**，无法用于访问其他服务（服务器已作出限制）。<br>
 All SOCKS5 proxies provided here are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)); **they're only designed for Telegram** and are NOT for any other uses (server-side restrictions applied).<br>
@@ -20,42 +20,42 @@ If you are already using Telegram, you can also:
 - 桌面版：左上角菜单→“设置”（Settings）→点击“高级设置”（Advanced Settings）下的“连接类型”（Connection type）右侧的链接→选中“通过 SOCKS5 代理”（TCP with custom socks5-proxy），然后按照下方信息手动设置。<br>
   Desktop version: "Menu" button on the top-left → Settings → Click the link next to "Connection type" under "Advanced Settings" → Select "TCP with custom socks5-proxy", then set up with the information below accordingly.
 
-### 第一组配置 Server 1
+### 第一组配置 / Server 1
 [点此自动设置 Click here to configure automatically][socks5-1]
 > 服务器/服务器地址（Server/Hostname）：23.95.9.4<br>
   端口（Port）：2333<br>
   用户名（Username）：googlehosts<br>
   密码（Password）：socks5
 
-### 第二组配置 Server 2
+### 第二组配置 / Server 2
 [点此自动设置 Click here to configure automatically][socks5-2]
 > 服务器/服务器地址（Server/Hostname）：23.95.44.53<br>
   端口（Port）：2333<br>
   用户名（Username）：googlehosts<br>
   密码（Password）：socks5
 
-### 第三组配置 Server 3
+### 第三组配置 / Server 3
 **这台服务器将会在晚些时候更新配置。请使用其他服务器。**<br>
 **We'll perform an upgrade to this server later today. Please use other servers instead.**<br>
 [点此自动设置 Click here to configure automatically][socks5-3]
 > 服务器/服务器地址（Server/Hostname）：107.174.205.58<br>
   端口（Port）：2333
 
-### 第四组配置 Server 4
+### 第四组配置 / Server 4
 [点此自动设置 Click here to configure automatically][socks5-4]
 > 服务器/服务器地址（Server/Hostname）：173.44.213.59<br>
   端口（Port）：2333<br>
   用户名（Username）：googlehosts<br>
   密码（Password）：socks5
 
-### 第五组配置 Server 5
+### 第五组配置 / Server 5
 [点此自动设置 Click here to configure automatically][socks5-5]
 > 服务器/服务器地址（Server/Hostname）：107.174.203.60<br>
   端口（Port）：2333<br>
   用户名（Username）：googlehosts<br>
   密码（Password）：socks5
 
-### 第六组配置 Server 6
+### 第六组配置 / Server 6
 [点此自动设置 Click here to configure automatically][socks5-6]
 > 服务器/服务器地址（Server/Hostname）：45.124.64.82<br>
   端口（Port）：2333<br>
