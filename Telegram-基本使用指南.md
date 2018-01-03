@@ -21,14 +21,14 @@ If you are already using Telegram, you can also:
   Desktop version: "Menu" button on the top-left → Settings → Click the link next to "Connection type" under "Advanced Settings" → Select "TCP with custom socks5-proxy", then set up with the information below accordingly.
 
 ### 第一组配置 / Server 1
-[点此自动设置 Click here to configure automatically][socks5-1]
+[点此自动设置 / Click here to configure automatically][socks5-1]
 > 服务器/服务器地址（Server/Hostname）：23.95.9.4<br>
   端口（Port）：2333<br>
   用户名（Username）：googlehosts<br>
   密码（Password）：socks5
 
 ### 第二组配置 / Server 2
-[点此自动设置 Click here to configure automatically][socks5-2]
+[点此自动设置 / Click here to configure automatically][socks5-2]
 > 服务器/服务器地址（Server/Hostname）：23.95.44.53<br>
   端口（Port）：2333<br>
   用户名（Username）：googlehosts<br>
@@ -37,26 +37,26 @@ If you are already using Telegram, you can also:
 ### 第三组配置 / Server 3
 **这台服务器将会在晚些时候更新配置。请使用其他服务器。**<br>
 **We'll perform an upgrade to this server later today. Please use other servers instead.**<br>
-[点此自动设置 Click here to configure automatically][socks5-3]
+[点此自动设置 / Click here to configure automatically][socks5-3]
 > 服务器/服务器地址（Server/Hostname）：107.174.205.58<br>
   端口（Port）：2333
 
 ### 第四组配置 / Server 4
-[点此自动设置 Click here to configure automatically][socks5-4]
+[点此自动设置 / Click here to configure automatically][socks5-4]
 > 服务器/服务器地址（Server/Hostname）：173.44.213.59<br>
   端口（Port）：2333<br>
   用户名（Username）：googlehosts<br>
   密码（Password）：socks5
 
 ### 第五组配置 / Server 5
-[点此自动设置 Click here to configure automatically][socks5-5]
+[点此自动设置 / Click here to configure automatically][socks5-5]
 > 服务器/服务器地址（Server/Hostname）：107.174.203.60<br>
   端口（Port）：2333<br>
   用户名（Username）：googlehosts<br>
   密码（Password）：socks5
 
 ### 第六组配置 / Server 6
-[点此自动设置 Click here to configure automatically][socks5-6]
+[点此自动设置 / Click here to configure automatically][socks5-6]
 > 服务器/服务器地址（Server/Hostname）：45.124.64.82<br>
   端口（Port）：2333<br>
   用户名（Username）：googlehosts<br>
