@@ -57,6 +57,7 @@ If you are already using Telegram, you can also:
   密码（Password）：socks5
 
 ### 第六组配置 / Server 6
+### 为中国优化 / optimized for China
 [点此自动设置 / Click here to configure automatically][socks5-6]
 > 服务器/服务器地址（Server/Hostname）：45.124.64.82<br>
   端口（Port）：2333<br>
