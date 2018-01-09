@@ -4,6 +4,7 @@
 [socks5-4]: https://t.me/socks?server=173.44.213.59&port=2333&user=googlehosts&pass=socks5
 [socks5-5]: https://t.me/socks?server=107.174.203.60&port=2333&user=googlehosts&pass=socks5
 [socks5-6]: https://t.me/socks?server=45.124.64.82&port=2333&user=googlehosts&pass=socks5
+[socks5-7]: https://t.me/socks?server=185.122.58.249&port=2333&user=googlehosts&pass=socks5
 [telegram-badge]: https://img.shields.io/badge/Google%20Hosts-Telegram-brightgreen.svg?style=flat-square
 [telegram-group-link]: https://t.me/googlehosts
 最终更新于2018年1月9日 / Last updated on Jan 9, 2018<br>
@@ -58,6 +59,13 @@ If you are already using Telegram, you can also:
 ### 第六组配置 / Server 6
 [点此自动设置 / Click here to configure automatically][socks5-6]
 > 服务器/服务器地址（Server/Hostname）：45.124.64.82<br>
+  端口（Port）：2333<br>
+  用户名（Username）：googlehosts<br>
+  密码（Password）：socks5
+
+### 第六组配置 / Server 7
+[点此自动设置 / Click here to configure automatically][socks5-7]
+> 服务器/服务器地址（Server/Hostname）：185.122.58.249<br>
   端口（Port）：2333<br>
   用户名（Username）：googlehosts<br>
   密码（Password）：socks5
