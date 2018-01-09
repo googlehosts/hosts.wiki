@@ -65,6 +65,7 @@ If you are already using Telegram, you can also:
   密码（Password）：socks5
 
 ### 第六组配置 / Server 7
+#### 为伊朗优化 / optimized for Iran
 [点此自动设置 / Click here to configure automatically][socks5-7]
 > 服务器/服务器地址（Server/Hostname）：185.122.58.249<br>
   端口（Port）：2333<br>
