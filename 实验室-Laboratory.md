@@ -6,9 +6,9 @@ All services provided on this page are for experimental purposes only. We provid
 All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)). Proper feedback is welcomed, but please keep in mind that we might be unable to respond or process them in time.
 
 ## [shadowsocks](https://shadowsocks.org)
-**注意**：下面的配置中均默认启用了 `simple-obfs` 插件，请确保您已安装（[Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)），否则请自行禁用。  
+**注意**：下面的配置中均默认启用了 `simple-obfs` 插件，请确保您已安装（[Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)），否则请自行禁用（不建议）。  
 插件参数中不包含 `obfs-host` 部分，您需要自行填写。  
-**NOTE**: This configuration enables the `simple-obfs` plugin by default, so make sure it is installed on your system ([Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)); otherwise please disable it.  
+**NOTE**: This configuration enables the `simple-obfs` plugin by default, so make sure it is installed on your system ([Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)); otherwise please disable it (not recommended).  
 You'll also have to fill in the `obfs-host` part in plugin's configuration.
 ### 第一组配置 / Server 1
 ![](https://user-images.githubusercontent.com/30754849/35733333-f1386342-0857-11e8-995f-dbe69c825b8c.png)
