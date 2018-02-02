@@ -1,6 +1,6 @@
 # 声明 / NOTICE
-本页面所提供的所有服务均为实验性用途，我们**不作任何保证**，**特别是连接速度以及可用性上的保证**。同时，我们严格禁止任何个人或组织将其用于任何形式的商业用途。**使用我们的服务即视为您承认并同意本条款**。  
-All services provided on this page are for experimental purposes only. We provide them **WITHOUT ANY WARRANTY**, **ESPECIALLY WARRANTY OF CONNECTION SPEED OR AVAILABILITY**. Commercial use of any kind is also prohibited. **BY USING OUR SERVICE YOU ACKNOWLEDGE AND AGREE TO FOLLOW THIS CLAUSE**.
+本页面所提供的所有服务均为实验性用途，我们**不作任何保证**，**特别是连接速度以及可用性上的保证**。同时，我们严格禁止任何个人或组织将其用于任何形式的商业用途。请在遵守中华人民共和国和美利坚众合国法律的前提下使用。**使用我们的服务即视为您承认并同意本条款**。  
+All services provided on this page are for experimental purposes only. We provide them **WITHOUT ANY WARRANTY**, **ESPECIALLY WARRANTY OF CONNECTION SPEED OR AVAILABILITY**. Commercial use of any kind is also prohibited. Your usage must obey the law of United States and People's Republic of China. **BY USING OUR SERVICE YOU ACKNOWLEDGE AND AGREE TO FOLLOW THIS CLAUSE**.
 
 所有服务皆由 @lrinQVQ 维护（[Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)）。我们欢迎一切适当的反馈，但请注意我们无法及时回复或处理。  
 All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)). Proper feedback is welcomed, but please keep in mind that we might be unable to respond or process them in time.
