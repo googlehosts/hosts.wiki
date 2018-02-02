@@ -1,14 +1,5 @@
-[socks5-1]: https://t.me/socks?server=23.95.9.4&port=2333&user=googlehosts&pass=socks5
-[socks5-2]: https://t.me/socks?server=23.95.44.53&port=2333&user=googlehosts&pass=socks5
-[socks5-3]: https://t.me/socks?server=107.174.205.58&port=2333&user=googlehosts&pass=socks5
-[socks5-4]: https://t.me/socks?server=173.44.213.59&port=2333&user=googlehosts&pass=socks5
-[socks5-5]: https://t.me/socks?server=107.174.203.60&port=2333&user=googlehosts&pass=socks5
-[socks5-6]: https://t.me/socks?server=45.124.64.82&port=2333&user=googlehosts&pass=socks5
-[socks5-7]: https://t.me/socks?server=185.122.58.249&port=2333&user=googlehosts&pass=socks5
-[socks5-8]: https://t.me/socks?server=107.175.215.211&port=2333&user=googlehosts&pass=socks5
 [telegram-badge]: https://img.shields.io/badge/Google%20Hosts-Telegram-brightgreen.svg?style=flat-square
 [telegram-group-link]: https://t.me/googlehosts
-最终更新于2018年1月14日 / Last updated on Jan 14, 2018  
 如果您是第一次使用 Telegram，请[点此了解如何注册](#%E6%88%91%E6%98%AF%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BD%BF%E7%94%A8-telegram)。
 
 # 公益 SOCKS5 代理 / Public SOCKS5 Proxies
@@ -24,69 +15,8 @@ If you are already using Telegram, you can also:
 - 桌面版：左上角菜单→“设置”（Settings）→点击“高级设置”（Advanced Settings）下的“连接类型”（Connection type）右侧的链接→选中“通过 SOCKS5 代理”（TCP with custom socks5-proxy），然后按照下方信息手动设置。  
   Desktop version: "Menu" button on the top-left → Settings → Click the link next to "Connection type" under "Advanced Settings" → Select "TCP with custom socks5-proxy", then set up with the information below accordingly.
 
-### 第一组配置 / Server 1
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-1]~~
-> ~~服务器/服务器地址（Server/Hostname）：23.95.9.4  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
-
-### 第二组配置 / Server 2
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-2]~~
-> ~~服务器/服务器地址（Server/Hostname）：23.95.44.53  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
-
-### 第三组配置 / Server 3
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-3]~~
-> ~~服务器/服务器地址（Server/Hostname）：107.174.205.58  
-  端口（Port）：2333
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
-
-### 第四组配置 / Server 4
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-4]~~
-> ~~服务器/服务器地址（Server/Hostname）：173.44.213.59  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
-
-### 第五组配置 / Server 5
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-5]~~
-> ~~服务器/服务器地址（Server/Hostname）：107.174.203.60  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
-
-### 第六组配置 / Server 6
-#### 为中国大陆用户优化 / Optimized for mainland Chinese users
-[点此自动设置 / Click here to configure automatically][socks5-6]
-> 服务器/服务器地址（Server/Hostname）：45.124.64.82  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5
-
-### 第七组配置 / Server 7
-#### 为伊朗用户优化 / Optimized for Iranian users
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-7]~~
-> ~~服务器/服务器地址（Server/Hostname）：185.122.58.249  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
-
-### 第八组配置 / Server 8
-[点此自动设置 / Click here to configure automatically][socks5-8]
-> 服务器/服务器地址（Server/Hostname）：107.175.215.211  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5
+_此处的内容已转移至 wiki [“实验室”](https://github.com/googlehosts/hosts/wiki/%E5%AE%9E%E9%AA%8C%E5%AE%A4---Laboratory#telegram-%E4%B8%93%E7%94%A8-socks5-%E4%BB%A3%E7%90%86--socks5-proxies-for-telegram)页面。  
+Contents here have moved to the ["Laboratory"](https://github.com/googlehosts/hosts/wiki/%E5%AE%9E%E9%AA%8C%E5%AE%A4---Laboratory#telegram-%E4%B8%93%E7%94%A8-socks5-%E4%BB%A3%E7%90%86--socks5-proxies-for-telegram) page of this wiki._
 
 # 我是第一次使用 Telegram
 
