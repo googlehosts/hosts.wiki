@@ -7,7 +7,8 @@ All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHu
 
 ## [shadowsocks](https://shadowsocks.org)
 **服务器禁止ICMP报文(也就是俗称的ping指令),如需测试延迟请使用tcpping/hping3测试2333端口延迟**。                            
-**Server ban ICMP messages (also known as Ping instructions), for testing delay use TCPPING / hping3 test 2333 port delay**.
+**Server ban ICMP messages (also known as Ping instructions), for testing delay use tcpping / hping3 test 2333 port delay**.
+
 **注意**：下面的配置中均默认启用了 `simple-obfs` 插件，请确保您已安装（[Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)），否则请自行禁用（不建议）。  
 插件参数中不包含 `obfs-host` 部分，您需要自行填写。  
 **NOTE**: This configuration enables the `simple-obfs` plugin by default, so make sure it is installed on your system ([Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)); otherwise please disable it (not recommended).  
