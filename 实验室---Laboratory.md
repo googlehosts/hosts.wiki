@@ -11,6 +11,7 @@ All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHu
 **NOTE**: This configuration enables the `simple-obfs` plugin by default, so make sure it is installed on your system ([Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)); otherwise please disable it.  
 You'll also have to fill in the `obfs-host` part in plugin's configuration.
 ### 第一组配置 / Server 1
+**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
 ![](https://user-images.githubusercontent.com/30754849/35733333-f1386342-0857-11e8-995f-dbe69c825b8c.png)
 ```
 {
@@ -24,6 +25,7 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
 ```
 
 ### 第二组配置 / Server 2
+**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
 ![](https://user-images.githubusercontent.com/30754849/35733464-7ea13fa6-0858-11e8-8524-ad979daa3f3d.png)
 ```
 {
@@ -90,11 +92,12 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
 
 ### 第六组配置 / Server 6
 #### 为中国大陆用户优化 / Optimized for mainland Chinese users
-[点此自动设置 / Click here to configure automatically][socks5-6]
-> 服务器/服务器地址（Server/Hostname）：45.124.64.82  
+**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
+~~[点此自动设置 / Click here to configure automatically][socks5-6]~~
+~~> 服务器/服务器地址（Server/Hostname）：45.124.64.82  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
-  密码（Password）：socks5
+  密码（Password）：socks5~~
 
 ### 第七组配置 / Server 7
 #### 为伊朗用户优化 / Optimized for Iranian users
@@ -106,8 +109,9 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
   密码（Password）：socks5~~
 
 ### 第八组配置 / Server 8
-[点此自动设置 / Click here to configure automatically][socks5-8]
-> 服务器/服务器地址（Server/Hostname）：107.175.215.211  
+**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
+~~[点此自动设置 / Click here to configure automatically][socks5-8]~~
+~~> 服务器/服务器地址（Server/Hostname）：107.175.215.211  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
-  密码（Password）：socks5
+  密码（Password）：socks5~~

@@ -4,7 +4,7 @@ Thanks for contributing to this project!
 ### Why are we still unable to use Google/Twitter/Facebook/OneDrive/Dropbox?
 GFW has made use of a vulnerability in current protocol to identify and block these websites when you attempt to visit them. To fully fix this problem, you'll have to wait for the official release of the new protocol (a.k.a TLS 1.3).  
 This might take a moment, plus both your browsers/clients and their servers are required to upgrade in order to make it work.  
-~~By the develop schedule, upgraded browsers are expected to release in Januray 2018.~~ [The latest version of TLS 1.3 (draft 23) was released on January 5, 2018](https://tools.ietf.org/html/draft-ietf-tls-tls13-23). It will be accepted on February 25 unless further changes occurs.  
+~~By the develop schedule, upgraded browsers are expected to release in Januray 2018. [The latest version of TLS 1.3 (draft 23) was released on January 5, 2018](https://tools.ietf.org/html/draft-ietf-tls-tls13-23). It will be accepted on February 25 unless further changes occurs.~~ [Draft 24 was released on February 15, 2018](https://tools.ietf.org/html/draft-ietf-tls-tls13-24). No further information at the moment.  
 Please consider using other method to use these services.  
 _To Iran users: We can confirm that the Iran government is also using this method to block sites (Tested with Facebook). Unfortunately this means you'll also have to wait._
 

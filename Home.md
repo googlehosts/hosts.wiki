@@ -6,7 +6,7 @@ For English version, click [here](https://github.com/googlehosts/hosts/wiki/FAQ-
 ### 为什么到现在都还上不了 Google/Twitter/Facebook/OneDrive/Dropbox 等服务？
 GFW 利用了现有协议中的漏洞对这些网站进行针对性封杀，因此要想修复这个问题必须等待新协议（即 TLS 1.3）的正式发布以及全面部署。  
 这可能需要较长的一段时间，且不仅需要您升级至受支持的的浏览器/客户端，还需要这些网站对他们的服务器进行升级；只有同时满足这两个条件，才能恢复这些网站的访问。  
-~~按开发时间表，更新后的浏览器将于2018年1月左右推出正式版。~~[TLS 1.3 的最新草案版本（第 23 号草案）已于2018年1月5日公开](https://tools.ietf.org/html/draft-ietf-tls-tls13-23)。如果没有其他变更，此草案将于2月25日通过。  
+~~按开发时间表，更新后的浏览器将于2018年1月左右推出正式版。[TLS 1.3 的最新草案版本（第 23 号草案）已于2018年1月5日公开](https://tools.ietf.org/html/draft-ietf-tls-tls13-23)。如果没有其他变更，此草案将于2月25日通过。~~[第 24 号草案已于2018年2月15日公开](https://tools.ietf.org/html/draft-ietf-tls-tls13-24)。目前暂时没有进一步的信息。  
 在此之前请考虑使用其他方式访问这些网站。
 
 ### 为什么无法通过 hosts 登录 Telegram？
