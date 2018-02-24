@@ -15,8 +15,8 @@ If you are already using Telegram, you can also:
 - 桌面版：左上角菜单→“设置”（Settings）→点击“高级设置”（Advanced Settings）下的“连接类型”（Connection type）右侧的链接→选中“通过 SOCKS5 代理”（TCP with custom socks5-proxy），然后按照下方信息手动设置。  
   Desktop version: "Menu" button on the top-left → Settings → Click the link next to "Connection type" under "Advanced Settings" → Select "TCP with custom socks5-proxy", then set up with the information below accordingly.
 
-_此处的内容已转移至 wiki [“实验室”](https://github.com/googlehosts/hosts/wiki/%E5%AE%9E%E9%AA%8C%E5%AE%A4---Laboratory#telegram-%E4%B8%93%E7%94%A8-socks5-%E4%BB%A3%E7%90%86--socks5-proxies-for-telegram)页面。  
-Contents here have moved to the ["Laboratory"](https://github.com/googlehosts/hosts/wiki/%E5%AE%9E%E9%AA%8C%E5%AE%A4---Laboratory#telegram-%E4%B8%93%E7%94%A8-socks5-%E4%BB%A3%E7%90%86--socks5-proxies-for-telegram) page of this wiki._
+_此处的内容已转移至 wiki [“实验室”](https://github.com/googlehosts/hosts/wiki/%E5%AE%9E%E9%AA%8C%E5%AE%A4-Laboratory#telegram-%E4%B8%93%E7%94%A8-socks5-%E4%BB%A3%E7%90%86--socks5-proxies-for-telegram)页面。  
+Contents here have moved to the ["Laboratory"](https://github.com/googlehosts/hosts/wiki/%E5%AE%9E%E9%AA%8C%E5%AE%A4-Laboratory#telegram-%E4%B8%93%E7%94%A8-socks5-%E4%BB%A3%E7%90%86--socks5-proxies-for-telegram) page of this wiki._
 
 # 我是第一次使用 Telegram
 
