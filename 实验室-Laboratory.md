@@ -25,6 +25,7 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
     "plugin_opts": "obfs=tls"
 }
 ```
+![1](https://i.loli.net/2018/03/06/5a9e9f39a9f1d.png)
 ```
 {
     "server":"107.161.91.233",
@@ -35,6 +36,7 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
     "plugin_opts": "obfs=http"
 }
 ```
+![2](https://i.loli.net/2018/03/06/5a9e9f75bf2b2.png)
 
 ### 第二组配置 / Server 2
 ![]()
@@ -48,6 +50,7 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
     "plugin_opts": "obfs=tls"
 }
 ```
+![3](https://i.loli.net/2018/03/06/5a9e9fa169efa.png)
 ```
 {
     "server":"107.161.91.234",
@@ -58,6 +61,7 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
     "plugin_opts": "obfs=http"
 }
 ```
+![4](https://i.loli.net/2018/03/06/5a9e9fae5f27c.png)
 
 ## Telegram 专用 SOCKS5 代理 / SOCKS5 Proxies for Telegram
 [socks5-1]: https://t.me/socks?server=23.95.9.4&port=2333&user=googlehosts&pass=socks5
