@@ -37,11 +37,10 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
 ```
 
 ### 第二组配置 / Server 2
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-![](https://user-images.githubusercontent.com/30754849/35733464-7ea13fa6-0858-11e8-8524-ad979daa3f3d.png)
+![]()
 ```
 {
-    "server":"172.245.229.61",
+    "server":"107.161.91.234",
     "server_port":2333,
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
@@ -51,7 +50,7 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
 ```
 ```
 {
-    "server":"172.245.229.61",
+    "server":"107.161.91.234",
     "server_port":2334,
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
