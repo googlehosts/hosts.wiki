@@ -14,11 +14,10 @@ All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHu
 **NOTE**: This configuration enables the `simple-obfs` plugin by default, so make sure it is installed on your system ([Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)); otherwise please disable it (not recommended).  
 You'll also have to fill in the `obfs-host` part in plugin's configuration.
 ### 第一组配置 / Server 1
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-![](https://user-images.githubusercontent.com/30754849/35733333-f1386342-0857-11e8-995f-dbe69c825b8c.png)
+![]()
 ```
 {
-    "server":"107.175.215.211",
+    "server":"107.161.91.233",
     "server_port":2333,
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
@@ -28,7 +27,7 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
 ```
 ```
 {
-    "server":"107.175.215.211",
+    "server":"107.161.91.233",
     "server_port":2334,
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
