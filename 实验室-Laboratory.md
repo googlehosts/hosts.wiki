@@ -2,19 +2,29 @@
 本页面所提供的所有服务均为实验性用途，我们**不作任何保证**，**特别是连接速度以及可用性上的保证**。同时，我们严格禁止任何个人或组织将其用于任何形式的商业用途。请在遵守中华人民共和国和美利坚众合国法律的前提下使用。**使用我们的服务即视为您承认并同意本条款**。  
 All services provided on this page are for experimental purposes only. We provide them **WITHOUT ANY WARRANTY**, **ESPECIALLY WARRANTY OF CONNECTION SPEED OR AVAILABILITY**. Commercial use of any kind is also prohibited. Your usage must obey the law of United States and People's Republic of China. **BY USING OUR SERVICE YOU ACKNOWLEDGE AND AGREE TO FOLLOW THIS CLAUSE**.
 
-所有服务皆由 @lrinQVQ 维护（[Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)）。我们欢迎一切适当的反馈，但请注意我们无法及时回复或处理。  
+所有服务皆由@lrinQVQ维护（[Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)）。我们欢迎一切适当的反馈，但请注意我们无法及时回复或处理。  
 All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)). Proper feedback is welcomed, but please keep in mind that we might be unable to respond or process them in time.
 
-## [shadowsocks](https://shadowsocks.org)
-**服务器禁止ICMP报文(也就是俗称的ping指令),如需测试延迟请使用tcpping/hping3测试2333端口延迟**。                            
-**Server ban ICMP messages (also known as Ping instructions), for testing delay use tcpping / hping3 test 2333 port delay**.
+## 防污染DNS / Anti-pollution DNS
+### 注意 / NOTE
+- 部分地区的移动用户可能完全无法将其作为系统DNS（因为绝大多数系统只会使用UDP 53端口进行通讯）。如果您有本地DNS客户端并且支持端口设置，您可以尝试改用2333端口进行通讯。
+CMCC users are likely unable to use it in system DNS settings, since most systems uses UDP port 53. If you have a local DNS client which can specify ports, see if you're lucky on port 2333.
+- 我们所有的解析结果均为权威结果，这意味着本DNS不会“自带翻墙功能”。同时，我们也计划将本HOSTS项目中的条目整合到本DNS的解析结果中。
+All results are authoritative, this means we do NOT provide proxy services with our DNS. We're planning to use data from our HOSTS project in the future.
+- 本DNS使用的上游分别为119.29.29.29（中国大陆国内）和8.8.8.8（其他地区），并且支持EDNS（仅限UDP 53）和DNSSEC。
+We use 119.29.29.29 (for sites in mainland China) and 8.8.8.8 (for rest of them) as our sources. We also support EDNS (on UDP port 53 only) and DNSSEC.
 
-**注意**：下面的配置中均默认启用了 `simple-obfs` 插件，请确保您已安装（[Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)），否则请自行禁用（不建议）。  
-插件参数中不包含 `obfs-host` 部分，您需要自行填写。  
-**NOTE**: This configuration enables the `simple-obfs` plugin by default, so make sure it is installed on your system ([Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)); otherwise please disable it (not recommended).  
-You'll also have to fill in the `obfs-host` part in plugin's configuration.
+> 主要服务器（Main server）：140.143.226.193  
+  备用服务器（Backup server）：103.45.4.22
+
+## [shadowsocks](https://shadowsocks.org)
+### 注意 / NOTE
+服务器禁止ICMP报文（也就是`ping`命令），如需测试延迟，请使用`tcpping`或`hping3`测试。  
+All servers do not accept ICMP messages (a.k.a. the `ping` command). For latency tests please use `tcpping` or `hping3` instead.
+
+下面的配置中均默认启用了 `simple-obfs` 插件，请确保您已安装（[Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)），否则请自行禁用（不建议）。    
+This configuration enables the `simple-obfs` plugin by default, make sure it is installed on your system ([Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)); otherwise please disable it (not recommended).  
 ### 第一组配置 / Server 1
-![]()
 ```
 {
     "server":"107.161.91.233",
@@ -22,7 +32,7 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
     "plugin": "obfs-local",
-    "plugin_opts": "obfs=tls"
+    "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
 }
 ```
 ![1](https://i.loli.net/2018/03/06/5a9e9f39a9f1d.png)
@@ -33,13 +43,12 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
     "plugin": "obfs-local",
-    "plugin_opts": "obfs=http"
+    "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
 }
 ```
 ![2](https://i.loli.net/2018/03/06/5a9e9f75bf2b2.png)
 
 ### 第二组配置 / Server 2
-![]()
 ```
 {
     "server":"107.161.91.234",
@@ -47,7 +56,7 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
     "plugin": "obfs-local",
-    "plugin_opts": "obfs=tls"
+    "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
 }
 ```
 ![3](https://i.loli.net/2018/03/06/5a9e9fa169efa.png)
@@ -58,12 +67,12 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
     "plugin": "obfs-local",
-    "plugin_opts": "obfs=http"
+    "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
 }
 ```
 ![4](https://i.loli.net/2018/03/06/5a9e9fae5f27c.png)
 
-## Telegram 专用 SOCKS5 代理 / SOCKS5 Proxies for Telegram
+## Telegram专用SOCKS5代理 / SOCKS5 Proxies for Telegram
 [socks5-1]: https://t.me/socks?server=23.95.9.4&port=2333&user=googlehosts&pass=socks5
 [socks5-2]: https://t.me/socks?server=23.95.44.53&port=2333&user=googlehosts&pass=socks5
 [socks5-3]: https://t.me/socks?server=107.174.205.58&port=2333&user=googlehosts&pass=socks5
@@ -72,7 +81,7 @@ You'll also have to fill in the `obfs-host` part in plugin's configuration.
 [socks5-6]: https://t.me/socks?server=45.124.64.82&port=2333&user=googlehosts&pass=socks5
 [socks5-7]: https://t.me/socks?server=185.122.58.249&port=2333&user=googlehosts&pass=socks5
 [socks5-8]: https://t.me/socks?server=107.175.215.211&port=2333&user=googlehosts&pass=socks5
-**注意**：这些代理只能用于访问 Telegram，无法用于访问其他服务（服务器已作出限制）。  
+**注意**：这些代理只能用于访问Telegram，无法用于访问其他服务（服务器已作出限制）。  
 **NOTE**: These proxies are only designed for Telegram and are NOT for any other uses (server-side restrictions applied).  
 
 ### 第一组配置 / Server 1
