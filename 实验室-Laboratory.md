@@ -7,11 +7,11 @@ All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHu
 
 ## 防污染DNS / Anti-pollution DNS
 ### 注意 / NOTE
-- 部分地区的移动用户可能完全无法将其作为系统DNS（因为绝大多数系统只会使用UDP 53端口进行通讯）。如果您有本地DNS客户端并且支持端口设置，您可以尝试改用2333端口进行通讯。
+- 部分地区的移动用户可能完全无法将其作为系统DNS（因为绝大多数系统只会使用UDP 53端口进行通讯）。如果您有本地DNS客户端并且支持端口设置，您可以尝试改用2333端口进行通讯。  
 CMCC users are likely unable to use it in system DNS settings, since most systems uses UDP port 53. If you have a local DNS client which can specify ports, see if you're lucky on port 2333.
-- 我们所有的解析结果均为权威结果，这意味着本DNS不会“自带翻墙功能”。同时，我们也计划将本HOSTS项目中的条目整合到本DNS的解析结果中。
+- 我们所有的解析结果均为权威结果，这意味着本DNS不会“自带翻墙功能”。同时，我们也计划将本HOSTS项目中的条目整合到本DNS的解析结果中。  
 All results are authoritative, this means we do NOT provide proxy services with our DNS. We're planning to use data from our HOSTS project in the future.
-- 本DNS使用的上游分别为119.29.29.29（中国大陆国内）和8.8.8.8（其他地区），并且支持EDNS（仅限UDP 53）和DNSSEC。
+- 本DNS使用的上游分别为119.29.29.29（中国大陆国内）和8.8.8.8（其他地区），并且支持EDNS（仅限UDP 53）和DNSSEC。  
 We use 119.29.29.29 (for sites in mainland China) and 8.8.8.8 (for rest of them) as our sources. We also support EDNS (on UDP port 53 only) and DNSSEC.
 
 > 主要服务器（Main server）：140.143.226.193  
@@ -19,10 +19,9 @@ We use 119.29.29.29 (for sites in mainland China) and 8.8.8.8 (for rest of them)
 
 ## [shadowsocks](https://shadowsocks.org)
 ### 注意 / NOTE
-服务器禁止ICMP报文（也就是`ping`命令），如需测试延迟，请使用`tcpping`或`hping3`测试。  
+- 服务器禁止ICMP报文（也就是`ping`命令），如需测试延迟，请使用`tcpping`或`hping3`测试。  
 All servers do not accept ICMP messages (a.k.a. the `ping` command). For latency tests please use `tcpping` or `hping3` instead.
-
-下面的配置中均默认启用了 `simple-obfs` 插件，请确保您已安装（[Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)），否则请自行禁用（不建议）。    
+- 下面的配置中均默认启用了 `simple-obfs` 插件，请确保您已安装（[Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)），否则请自行禁用（不建议）。    
 This configuration enables the `simple-obfs` plugin by default, make sure it is installed on your system ([Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)); otherwise please disable it (not recommended).  
 ### 第一组配置 / Server 1
 ```
