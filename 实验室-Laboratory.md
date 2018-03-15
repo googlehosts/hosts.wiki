@@ -24,6 +24,7 @@ All servers do not accept ICMP messages (a.k.a. the `ping` command). For latency
 - 下面的配置中均默认启用了 `simple-obfs` 插件，请确保您已安装（[Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)），否则请自行禁用（不建议）。    
 This configuration enables the `simple-obfs` plugin by default, make sure it is installed on your system ([Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)); otherwise please disable it (not recommended).  
 ### 第一组配置 / Server 1
+**针对联通/移动优化 Optimized for China Unicom / China Mobile**
 ```
 {
     "server":"107.161.91.233",
@@ -34,7 +35,7 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
     "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
 }
 ```
-![1](https://i.loli.net/2018/03/06/5a9e9f39a9f1d.png)
+![](https://user-images.githubusercontent.com/30754849/37475439-b1f07b7c-28ad-11e8-9946-55e03eb95b66.png)
 ```
 {
     "server":"107.161.91.233",
@@ -45,9 +46,10 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
     "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
 }
 ```
-![2](https://i.loli.net/2018/03/06/5a9e9f75bf2b2.png)
+![](https://user-images.githubusercontent.com/30754849/37475619-141b581c-28ae-11e8-8d2f-41cdf05b3ec8.png)
 
 ### 第二组配置 / Server 2
+**针对联通/移动优化 Optimized for China Unicom / China Mobile**
 ```
 {
     "server":"107.161.91.234",
@@ -58,7 +60,7 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
     "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
 }
 ```
-![3](https://i.loli.net/2018/03/06/5a9e9fa169efa.png)
+![](https://user-images.githubusercontent.com/30754849/37475900-be04b080-28ae-11e8-9f5b-db44b40e1de8.png)
 ```
 {
     "server":"107.161.91.234",
@@ -69,7 +71,32 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
     "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
 }
 ```
-![4](https://i.loli.net/2018/03/06/5a9e9fae5f27c.png)
+![](https://user-images.githubusercontent.com/30754849/37475937-d25d3b2e-28ae-11e8-895f-8de34f6df0ab.png)
+
+### 第三组配置 / Server 3
+**针对电信优化 Optimized for China Telecom**
+```
+{
+    "server":"104.223.56.187",
+    "server_port":2333,
+    "password":"googlehosts",
+    "method":"chacha20-ietf-poly1305",
+    "plugin": "obfs-local",
+    "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
+}
+```
+![](https://user-images.githubusercontent.com/30754849/37476027-0f87eeb8-28af-11e8-9f01-70fc72d74964.png)
+```
+{
+    "server":"104.223.56.187",
+    "server_port":2334,
+    "password":"googlehosts",
+    "method":"chacha20-ietf-poly1305",
+    "plugin": "obfs-local",
+    "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
+}
+```
+![](https://user-images.githubusercontent.com/30754849/37476016-01a9c9ce-28af-11e8-8a91-6c8b750d1853.png)
 
 ## Telegram专用SOCKS5代理 / SOCKS5 Proxies for Telegram
 [socks5-1]: https://t.me/socks?server=23.95.9.4&port=2333&user=googlehosts&pass=socks5
