@@ -74,29 +74,8 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
 ![](https://user-images.githubusercontent.com/30754849/37475937-d25d3b2e-28ae-11e8-895f-8de34f6df0ab.png)
 
 ### 第三组配置 / Server 3
-**针对电信优化 Optimized for China Telecom**
-```
-{
-    "server":"104.223.56.187",
-    "server_port":2333,
-    "password":"googlehosts",
-    "method":"chacha20-ietf-poly1305",
-    "plugin": "obfs-local",
-    "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
-}
-```
-![](https://user-images.githubusercontent.com/30754849/37476027-0f87eeb8-28af-11e8-9f01-70fc72d74964.png)
-```
-{
-    "server":"104.223.56.187",
-    "server_port":2334,
-    "password":"googlehosts",
-    "method":"chacha20-ietf-poly1305",
-    "plugin": "obfs-local",
-    "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
-}
-```
-![](https://user-images.githubusercontent.com/30754849/37476016-01a9c9ce-28af-11e8-8a91-6c8b750d1853.png)
+**针对电信优化 Optimized for China Telecom**  
+**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
 
 ## Telegram专用SOCKS5代理 / SOCKS5 Proxies for Telegram
 [socks5-1]: https://t.me/socks?server=23.95.9.4&port=2333&user=googlehosts&pass=socks5
@@ -112,66 +91,26 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
 
 ### 第一组配置 / Server 1
 **服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-1]~~
-> ~~服务器/服务器地址（Server/Hostname）：23.95.9.4  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
 
 ### 第二组配置 / Server 2
 **服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-2]~~
-> ~~服务器/服务器地址（Server/Hostname）：23.95.44.53  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
 
 ### 第三组配置 / Server 3
 **服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-3]~~
-> ~~服务器/服务器地址（Server/Hostname）：107.174.205.58  
-  端口（Port）：2333
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
 
 ### 第四组配置 / Server 4
 **服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-4]~~
-> ~~服务器/服务器地址（Server/Hostname）：173.44.213.59  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
 
 ### 第五组配置 / Server 5
 **服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-5]~~
-> ~~服务器/服务器地址（Server/Hostname）：107.174.203.60  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
 
 ### 第六组配置 / Server 6
 #### 为中国大陆用户优化 / Optimized for mainland Chinese users
 **服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-6]~~
-> ~~服务器/服务器地址（Server/Hostname）：45.124.64.82  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
 
 ### 第七组配置 / Server 7
 #### 为伊朗用户优化 / Optimized for Iranian users
 **服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-7]~~
-> ~~服务器/服务器地址（Server/Hostname）：185.122.58.249  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
 
 ### 第八组配置 / Server 8
 **服务器升级维护中，暂不可用。This server is currently under maintenance.**  
-~~[点此自动设置 / Click here to configure automatically][socks5-8]~~
-> ~~服务器/服务器地址（Server/Hostname）：107.175.215.211  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5~~
