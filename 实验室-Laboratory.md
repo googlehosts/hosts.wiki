@@ -123,7 +123,7 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
 ### 第三组配置 / Server 3
 [点此自动设置 / Click here to configure automatically][socks5-3]
 > 服务器/服务器地址（Server/Hostname）：107.174.205.58  
-  端口（Port）：2333
+  端口（Port）：2333  
   用户名（Username）：googlehosts  
   密码（Password）：socks5  
 
