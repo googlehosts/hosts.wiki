@@ -111,11 +111,11 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
 **NOTE**: These proxies are only designed for Telegram and are NOT for any other uses (server-side restrictions applied).  
 
 ### 第一组配置 / Server 1
-~~[点此自动设置 / Click here to configure automatically][socks5-1]~~
-> ~~服务器/服务器地址（Server/Hostname）：23.95.9.4  
+[点此自动设置 / Click here to configure automatically][socks5-1]
+> 服务器/服务器地址（Server/Hostname）：23.95.9.4  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
-  密码（Password）：socks5~~  
+  密码（Password）：socks5  
 
 ### 第二组配置 / Server 2
 **服务器升级维护中，暂不可用。This server is currently under maintenance.**  
@@ -127,11 +127,11 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
 **服务器升级维护中，暂不可用。This server is currently under maintenance.**  
 
 ### 第五组配置 / Server 5
-~~[点此自动设置 / Click here to configure automatically][socks5-5]~~
-> ~~服务器/服务器地址（Server/Hostname）：107.174.203.60  
+[点此自动设置 / Click here to configure automatically][socks5-5]
+> 服务器/服务器地址（Server/Hostname）：107.174.203.60  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
-  密码（Password）：socks5~~ maintenance.**  
+  密码（Password）：socks5  
 
 ### 第六组配置 / Server 6
 #### 为中国大陆用户优化 / Optimized for mainland Chinese users
