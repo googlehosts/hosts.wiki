@@ -139,7 +139,11 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
 
 ### 第七组配置 / Server 7
 #### 为伊朗用户优化 / Optimized for Iranian users
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
+[点此自动设置 / Click here to configure automatically][socks5-7]
+-> 服务器/服务器地址（Server/Hostname）：185.122.58.249  
+-  端口（Port）：2333  
+-  用户名（Username）：googlehosts  
+-  密码（Password）：socks5  
 
 ### 第八组配置 / Server 8
 **服务器升级维护中，暂不可用。This server is currently under maintenance.**  
