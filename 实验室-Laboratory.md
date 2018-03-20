@@ -75,7 +75,28 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
 
 ### 第三组配置 / Server 3
 **针对电信优化 Optimized for China Telecom**  
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
+```
+{
+    "server":"104.223.56.187",
+    "server_port":2333,
+    "password":"googlehosts",
+    "method":"chacha20-ietf-poly1305",
+    "plugin": "obfs-local",
+    "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
+}
+```
+![](https://user-images.githubusercontent.com/30754849/37476027-0f87eeb8-28af-11e8-9f01-70fc72d74964.png)
+```
+{
+    "server":"104.223.56.187",
+    "server_port":2334,
+    "password":"googlehosts",
+    "method":"chacha20-ietf-poly1305",
+    "plugin": "obfs-local",
+    "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
+}
+```
+![](https://user-images.githubusercontent.com/30754849/37476016-01a9c9ce-28af-11e8-8a91-6c8b750d1853.png)
 
 ## Telegram专用SOCKS5代理 / SOCKS5 Proxies for Telegram
 [socks5-1]: https://t.me/socks?server=23.95.9.4&port=2333&user=googlehosts&pass=socks5
