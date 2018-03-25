@@ -21,6 +21,8 @@ We use 119.29.29.29 (for sites in mainland China) and 8.8.8.8 (for rest of them)
 ### 注意 / NOTE
 - 服务器禁止ICMP报文（也就是`ping`命令），如需测试延迟，请使用`tcpping`或`hping3`测试。  
 All servers do not accept ICMP messages (a.k.a. the `ping` command). For latency tests please use `tcpping` or `hping3` instead.
+- 所有服务器均兼容Google Jigsaw出品的[Outline](https://s3.amazonaws.com/outline-vpn/index.html)客户端，请直接复制二维码下方的Access Key（以 `ss://` 开头）即可使用。如果您使用官方shadowsocks客户端，我们仍建议您扫描二维码，因为Access Key中不含混淆插件的配置。  
+All servers are compatible with [Outline](https://s3.amazonaws.com/outline-vpn/index.html) app by Google Jigsaw, just copy the access key (starting with `ss://`) under the QR code and you should be good to go. If you're using official shadowsocks clients, we still recommend the QR code instead, as access keys doesn't contain configurations to the obfuscation plugin.
 - 下面的配置中均默认启用了 `simple-obfs` 插件，请确保您已安装（[Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)），否则请自行禁用（不建议）。    
 This configuration enables the `simple-obfs` plugin by default, make sure it is installed on your system ([Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)); otherwise please disable it (not recommended).  
 ### 第一组配置 / Server 1
@@ -35,7 +37,8 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
     "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
 }
 ```
-![](https://user-images.githubusercontent.com/30754849/37475439-b1f07b7c-28ad-11e8-9946-55e03eb95b66.png)
+![](https://user-images.githubusercontent.com/30754849/37475439-b1f07b7c-28ad-11e8-9946-55e03eb95b66.png)  
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.161.91.233:2333`
 ```
 {
     "server":"107.161.91.233",
@@ -46,13 +49,14 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
     "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
 }
 ```
-![](https://user-images.githubusercontent.com/30754849/37475619-141b581c-28ae-11e8-8d2f-41cdf05b3ec8.png)
+![](https://user-images.githubusercontent.com/30754849/37475619-141b581c-28ae-11e8-8d2f-41cdf05b3ec8.png)  
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.161.91.233:2334`
 
 ### 第二组配置 / Server 2
-**针对联通/移动优化 Optimized for China Unicom / China Mobile**
+**针对电信/联通优化 Optimized for China Telecom / China Unicom**
 ```
 {
-    "server":"107.161.91.234",
+    "server":"107.150.12.229",
     "server_port":2333,
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
@@ -60,10 +64,11 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
     "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
 }
 ```
-![](https://user-images.githubusercontent.com/30754849/37475900-be04b080-28ae-11e8-9f5b-db44b40e1de8.png)
+![](https://user-images.githubusercontent.com/30754849/37875781-5244dc24-3076-11e8-8964-6800eb1904c7.png)  
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.150.12.229:2333`
 ```
 {
-    "server":"107.161.91.234",
+    "server":"107.150.12.229",
     "server_port":2334,
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
@@ -71,7 +76,8 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
     "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
 }
 ```
-![](https://user-images.githubusercontent.com/30754849/37475937-d25d3b2e-28ae-11e8-895f-8de34f6df0ab.png)
+![](https://user-images.githubusercontent.com/30754849/37875763-2e736720-3076-11e8-9dff-bcabb2d58a61.png)  
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.150.12.229:2334`
 
 ### 第三组配置 / Server 3
 **针对电信优化 Optimized for China Telecom**  
@@ -85,7 +91,8 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
     "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
 }
 ```
-![](https://user-images.githubusercontent.com/30754849/37476027-0f87eeb8-28af-11e8-9f01-70fc72d74964.png)
+![](https://user-images.githubusercontent.com/30754849/37476027-0f87eeb8-28af-11e8-9f01-70fc72d74964.png)  
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2333`
 ```
 {
     "server":"104.223.56.187",
@@ -96,7 +103,8 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
     "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
 }
 ```
-![](https://user-images.githubusercontent.com/30754849/37476016-01a9c9ce-28af-11e8-8a91-6c8b750d1853.png)
+![](https://user-images.githubusercontent.com/30754849/37476016-01a9c9ce-28af-11e8-8a91-6c8b750d1853.png)  
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2334`
 
 ## Telegram专用SOCKS5代理 / SOCKS5 Proxies for Telegram
 [socks5-1]: https://t.me/socks?server=23.95.9.4&port=2333&user=googlehosts&pass=socks5
