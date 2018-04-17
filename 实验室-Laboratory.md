@@ -108,9 +108,9 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2334
 
 ## Telegram专用SOCKS5代理 / SOCKS5 Proxies for Telegram
 [socks5-1]: https://t.me/socks?server=23.95.9.4&port=2333&user=googlehosts&pass=socks5
-[socks5-2]: https://t.me/socks?server=23.95.44.53&port=2333&user=googlehosts&pass=socks5
+[socks5-2]: https://t.me/socks?server=notavailable.googlehosts.org&port=2333&user=googlehosts&pass=socks5
 [socks5-3]: https://t.me/socks?server=107.174.205.58&port=2333&user=googlehosts&pass=socks5
-[socks5-4]: https://t.me/socks?server=173.44.213.59&port=2333&user=googlehosts&pass=socks5
+[socks5-4]: https://t.me/socks?server=notavailable.googlehosts.org&port=2333&user=googlehosts&pass=socks5
 [socks5-5]: https://t.me/socks?server=107.174.203.60&port=2333&user=googlehosts&pass=socks5
 [socks5-6]: https://t.me/socks?server=45.124.64.82&port=2333&user=googlehosts&pass=socks5
 [socks5-7]: https://t.me/socks?server=185.122.58.249&port=2333&user=googlehosts&pass=socks5
@@ -126,7 +126,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2334
   密码（Password）：socks5  
 
 ### 第二组配置 / Server 2
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
+**此服务器目前已退休。This server has retired.**  
 
 ### 第三组配置 / Server 3
 [点此自动设置 / Click here to configure automatically][socks5-3]
@@ -136,7 +136,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2334
   密码（Password）：socks5  
 
 ### 第四组配置 / Server 4
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
+**此服务器目前已退休。This server has retired.**  
 
 ### 第五组配置 / Server 5
 [点此自动设置 / Click here to configure automatically][socks5-5]
@@ -147,7 +147,11 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2334
 
 ### 第六组配置 / Server 6
 #### 为中国大陆用户优化 / Optimized for mainland Chinese users
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
+[点此自动设置 / Click here to configure automatically][socks5-6]
+> 服务器/服务器地址（Server/Hostname）：45.124.64.82  
+  端口（Port）：2333  
+  用户名（Username）：googlehosts  
+  密码（Password）：socks5
 
 ### 第七组配置 / Server 7
 #### 为伊朗用户优化 / Optimized for Iranian users
@@ -158,4 +162,8 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2334
   密码（Password）：socks5  
 
 ### 第八组配置 / Server 8
-**服务器升级维护中，暂不可用。This server is currently under maintenance.**  
+[点此自动设置 / Click here to configure automatically][socks5-8]
+> 服务器/服务器地址（Server/Hostname）：107.175.215.211  
+  端口（Port）：2333  
+  用户名（Username）：googlehosts  
+  密码（Password）：socks5
