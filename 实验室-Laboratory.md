@@ -170,7 +170,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2334
   密码（Password）：socks5
 
 ### 第九组配置 / Server 9
-#### 为俄罗斯用户优化 / Optimized for Russia users
+#### 为俄罗斯用户优化 / Optimized for Russian users
 [点此自动设置 / Click here to configure automatically][socks5-9]
 > 服务器/服务器地址（Server/Hostname）：185.116.237.11  
   端口（Port）：2333  
