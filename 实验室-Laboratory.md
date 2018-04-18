@@ -15,7 +15,7 @@ All results are authoritative, this means we do NOT provide proxy services with 
 We use 119.29.29.29 (for sites in mainland China) and 8.8.8.8 (for rest of them) as our sources. We also support EDNS (on UDP port 53 only) and DNSSEC.
 
 > 主要服务器（Main server）：140.143.226.193  
-  备用服务器（Backup server）：103.45.4.22
+  备用服务器（Backup server）：120.132.13.50
 
 ## [shadowsocks](https://shadowsocks.org)
 ### 注意 / NOTE
