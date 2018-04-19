@@ -9,10 +9,10 @@ All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHu
 ### 注意 / NOTE
 - 部分地区的移动用户可能完全无法将其作为系统DNS（因为绝大多数系统只会使用UDP 53端口进行通讯）。如果您有本地DNS客户端并且支持端口设置，您可以尝试改用2333端口进行通讯。  
 CMCC users are likely unable to use it in system DNS settings, since most systems uses UDP port 53. If you have a local DNS client which can specify ports, see if you're lucky on port 2333.
-- 我们所有的解析结果均为权威结果，这意味着本DNS不会“自带翻墙功能”。同时，我们也计划将本HOSTS项目中的条目整合到本DNS的解析结果中。  
-All results are authoritative, this means we do NOT provide proxy services with our DNS. We're planning to use data from our HOSTS project in the future.
-- 本DNS使用的上游分别为119.29.29.29（中国大陆国内）和8.8.8.8（其他地区），并且支持EDNS（仅限UDP 53）和DNSSEC。  
-We use 119.29.29.29 (for sites in mainland China) and 8.8.8.8 (for rest of them) as our sources. We also support EDNS (on UDP port 53 only) and DNSSEC.
+- 我们所有的解析结果均为权威结果，这意味着本DNS不会“自带翻墙功能”。 
+All results are authoritative, this means we do NOT provide proxy services with our DNS. 
+- 本DNS使用的上游分别为119.29.29.29（中国大陆国内）和 8.8.8.8（其他地区），并且支持EDNS 和 DNSSEC。  
+We use 119.29.29.29 (for sites in mainland China) and 8.8.8.8 (for rest of them) as our sources. We also support EDNS and DNSSEC.
 
 > 主要服务器（Main server）：140.143.226.193  
   备用服务器（Backup server）：120.132.13.50
