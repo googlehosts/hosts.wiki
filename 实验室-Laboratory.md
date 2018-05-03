@@ -113,7 +113,6 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2334
 [socks5-4]: https://t.me/socks?server=notavailable.googlehosts.org&port=2333&user=googlehosts&pass=socks5
 [socks5-5]: https://t.me/socks?server=107.174.203.60&port=2333&user=googlehosts&pass=socks5
 [socks5-6]: https://t.me/socks?server=45.124.64.82&port=2333&user=googlehosts&pass=socks5
-[socks5-7]: https://t.me/socks?server=185.122.58.249&port=2333&user=googlehosts&pass=socks5
 [socks5-8]: https://t.me/socks?server=107.175.215.211&port=2333&user=googlehosts&pass=socks5
 [socks5-9]: https://t.me/socks?server=185.116.237.11&port=2333&user=googlehosts&pass=socks5
 **注意**：这些代理只能用于访问Telegram，无法用于访问其他服务（服务器已作出限制）。  
@@ -156,11 +155,8 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2334
 
 ### 第七组配置 / Server 7
 #### 为伊朗用户优化 / Optimized for Iranian users
-[点此自动设置 / Click here to configure automatically][socks5-7]
-> 服务器/服务器地址（Server/Hostname）：185.122.58.249  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5  
+> 服务器/服务器地址（Server/Hostname）：HTTP代理 (HTTP PROXY)：185.122.58.249  
+  端口（Port）：80
 
 ### 第八组配置 / Server 8
 [点此自动设置 / Click here to configure automatically][socks5-8]
