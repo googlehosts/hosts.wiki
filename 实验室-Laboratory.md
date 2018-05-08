@@ -107,40 +107,48 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2333
 Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2334`
 
 ## Telegram专用SOCKS5代理 / SOCKS5 Proxies for Telegram
-[socks5-1]: https://t.me/socks?server=23.95.9.4&port=2333&user=googlehosts&pass=socks5
-[socks5-2]: https://t.me/socks?server=notavailable.googlehosts.org&port=2333&user=googlehosts&pass=socks5
-[socks5-3]: https://t.me/socks?server=107.174.205.58&port=2333&user=googlehosts&pass=socks5
-[socks5-4]: https://t.me/socks?server=notavailable.googlehosts.org&port=2333&user=googlehosts&pass=socks5
-[socks5-5]: https://t.me/socks?server=107.174.203.60&port=2333&user=googlehosts&pass=socks5
-[socks5-6]: https://t.me/socks?server=45.124.64.82&port=2333&user=googlehosts&pass=socks5
-[socks5-8]: https://t.me/socks?server=107.175.215.211&port=2333&user=googlehosts&pass=socks5
-[socks5-9]: https://t.me/socks?server=185.116.237.11&port=2333&user=googlehosts&pass=socks5
+[socks5-1]: https://t.me/socks?server=tgsocks5-1.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-2]: https://t.me/socks?server=tgsocks5-2.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-3]: https://t.me/socks?server=tgsocks5-3.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-4]: https://t.me/socks?server=tgsocks5-4.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-5]: https://t.me/socks?server=tgsocks5-5.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-6]: https://t.me/socks?server=tgsocks5-6.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-8]: https://t.me/socks?server=pending&port=2333&user=googlehosts&pass=socks5
+[socks5-9]: https://t.me/socks?server=tgsocks5-9.googlehosts.org&port=2333&user=googlehosts&pass=socks5
 **注意**：这些代理只能用于访问Telegram，无法用于访问其他服务（服务器已作出限制）。  
 **NOTE**: These proxies are only designed for Telegram and are NOT for any other uses (server-side restrictions applied).  
 
 ### 第一组配置 / Server 1
 [点此自动设置 / Click here to configure automatically][socks5-1]
-> 服务器/服务器地址（Server/Hostname）：23.95.9.4  
+> 服务器/服务器地址（Server/Hostname）：tgsocks5-1.googlehosts.org  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
   密码（Password）：socks5  
 
 ### 第二组配置 / Server 2
-**此服务器目前已退休。This server has retired.**  
+[点此自动设置 / Click here to configure automatically][socks5-2]
+> 服务器/服务器地址（Server/Hostname）：tgsocks5-2.googlehosts.org  
+  端口（Port）：2333  
+  用户名（Username）：googlehosts  
+  密码（Password）：socks5  
 
 ### 第三组配置 / Server 3
 [点此自动设置 / Click here to configure automatically][socks5-3]
-> 服务器/服务器地址（Server/Hostname）：107.174.205.58  
+> 服务器/服务器地址（Server/Hostname）：tgsocks5-3.googlehosts.org  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
   密码（Password）：socks5  
 
 ### 第四组配置 / Server 4
-**此服务器目前已退休。This server has retired.**  
+[点此自动设置 / Click here to configure automatically][socks5-4]
+> 服务器/服务器地址（Server/Hostname）：tgsocks5-4.googlehosts.org  
+  端口（Port）：2333  
+  用户名（Username）：googlehosts  
+  密码（Password）：socks5  
 
 ### 第五组配置 / Server 5
 [点此自动设置 / Click here to configure automatically][socks5-5]
-> 服务器/服务器地址（Server/Hostname）：107.174.203.60  
+> 服务器/服务器地址（Server/Hostname）：tgsocks5-5.googlehosts.org  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
   密码（Password）：socks5  
@@ -148,7 +156,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2334
 ### 第六组配置 / Server 6
 #### 为中国大陆用户优化 / Optimized for mainland Chinese users
 [点此自动设置 / Click here to configure automatically][socks5-6]
-> 服务器/服务器地址（Server/Hostname）：45.124.64.82  
+> 服务器/服务器地址（Server/Hostname）：tgsocks5-6.googlehosts.org  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
   密码（Password）：socks5
@@ -159,16 +167,12 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2334
   端口（Port）：80
 
 ### 第八组配置 / Server 8
-[点此自动设置 / Click here to configure automatically][socks5-8]
-> 服务器/服务器地址（Server/Hostname）：107.175.215.211  
-  端口（Port）：2333  
-  用户名（Username）：googlehosts  
-  密码（Password）：socks5
+**此服务器目前已退休。This server has retired.** 
 
 ### 第九组配置 / Server 9
 #### 为俄罗斯用户优化 / Optimized for Russian users
 [点此自动设置 / Click here to configure automatically][socks5-9]
-> 服务器/服务器地址（Server/Hostname）：185.116.237.11  
+> 服务器/服务器地址（Server/Hostname）：tgsocks5-9.googlehosts.org  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
   密码（Password）：socks5
