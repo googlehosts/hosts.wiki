@@ -29,7 +29,7 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
 **针对联通/移动优化 Optimized for China Unicom / China Mobile**
 ```
 {
-    "server":"107.161.91.233",
+    "server":"ss-1.googlehosts.org",
     "server_port":2333,
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
@@ -41,7 +41,7 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
 Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.161.91.233:2333`
 ```
 {
-    "server":"107.161.91.233",
+    "server":"ss-1.googlehosts.org",
     "server_port":2334,
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
@@ -56,7 +56,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.161.91.233:2334
 **针对电信/联通优化 Optimized for China Telecom / China Unicom**
 ```
 {
-    "server":"107.150.12.229",
+    "server":"ss-2.googlehosts.org",
     "server_port":2333,
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
@@ -68,7 +68,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.161.91.233:2334
 Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.150.12.229:2333`
 ```
 {
-    "server":"107.150.12.229",
+    "server":"ss-2.googlehosts.org",
     "server_port":2334,
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
@@ -83,7 +83,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.150.12.229:2334
 **针对电信优化 Optimized for China Telecom**  
 ```
 {
-    "server":"104.223.56.187",
+    "server":"ss-3.googlehosts.org",
     "server_port":2333,
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
@@ -95,7 +95,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.150.12.229:2334
 Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2333`
 ```
 {
-    "server":"104.223.56.187",
+    "server":"ss-3.googlehosts.org",
     "server_port":2334,
     "password":"googlehosts",
     "method":"chacha20-ietf-poly1305",
