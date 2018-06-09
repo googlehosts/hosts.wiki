@@ -37,7 +37,7 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
     "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
 }
 ```
-![](https://user-images.githubusercontent.com/30754849/37475439-b1f07b7c-28ad-11e8-9946-55e03eb95b66.png)  
+![](https://user-images.githubusercontent.com/12861134/41191763-a833c28a-6c26-11e8-95de-16d9bcea6d8d.png)  
 Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.161.91.233:2333`
 ```
 {
