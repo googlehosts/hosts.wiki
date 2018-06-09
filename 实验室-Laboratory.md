@@ -76,7 +76,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.or
     "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
 }
 ```
-![](https://user-images.githubusercontent.com/30754849/37875763-2e736720-3076-11e8-9dff-bcabb2d58a61.png)  
+![](https://user-images.githubusercontent.com/12861134/41191994-56ce8f5c-6c2a-11e8-80fb-b83ab5764bb2.png)  
 Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2334`
 
 ### 第三组配置 / Server 3
