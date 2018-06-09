@@ -103,7 +103,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.or
     "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
 }
 ```
-![](https://user-images.githubusercontent.com/30754849/37476016-01a9c9ce-28af-11e8-8a91-6c8b750d1853.png)  
+![](https://user-images.githubusercontent.com/12861134/41192150-6c053fb8-6c2c-11e8-8d72-335dad9a56fb.png)  
 Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2334`
 
 ## Telegram专用SOCKS5代理 / SOCKS5 Proxies for Telegram
