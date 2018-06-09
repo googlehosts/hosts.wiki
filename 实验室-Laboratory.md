@@ -64,7 +64,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-1.googlehosts.or
     "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
 }
 ```
-![](https://user-images.githubusercontent.com/30754849/37875781-5244dc24-3076-11e8-8964-6800eb1904c7.png)  
+![](https://user-images.githubusercontent.com/12861134/41191954-8c8965c8-6c29-11e8-884d-cd31ad49fe58.png)  
 Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2333`
 ```
 {
