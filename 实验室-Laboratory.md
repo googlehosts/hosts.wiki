@@ -38,7 +38,7 @@ This configuration enables the `simple-obfs` plugin by default, make sure it is 
 }
 ```
 ![](https://user-images.githubusercontent.com/12861134/41191763-a833c28a-6c26-11e8-95de-16d9bcea6d8d.png)  
-Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.161.91.233:2333`
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-1.googlehosts.org:2333`
 ```
 {
     "server":"ss-1.googlehosts.org",
@@ -50,7 +50,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.161.91.233:2333
 }
 ```
 ![](https://user-images.githubusercontent.com/30754849/37475619-141b581c-28ae-11e8-8d2f-41cdf05b3ec8.png)  
-Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.161.91.233:2334`
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-1.googlehosts.org:2334`
 
 ### 第二组配置 / Server 2
 **针对电信/联通优化 Optimized for China Telecom / China Unicom**
@@ -65,7 +65,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.161.91.233:2334
 }
 ```
 ![](https://user-images.githubusercontent.com/30754849/37875781-5244dc24-3076-11e8-8964-6800eb1904c7.png)  
-Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.150.12.229:2333`
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2333`
 ```
 {
     "server":"ss-2.googlehosts.org",
@@ -77,7 +77,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.150.12.229:2333
 }
 ```
 ![](https://user-images.githubusercontent.com/30754849/37875763-2e736720-3076-11e8-9dff-bcabb2d58a61.png)  
-Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.150.12.229:2334`
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2334`
 
 ### 第三组配置 / Server 3
 **针对电信优化 Optimized for China Telecom**  
@@ -92,7 +92,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@107.150.12.229:2334
 }
 ```
 ![](https://user-images.githubusercontent.com/30754849/37476027-0f87eeb8-28af-11e8-9f01-70fc72d74964.png)  
-Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2333`
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2333`
 ```
 {
     "server":"ss-3.googlehosts.org",
@@ -104,7 +104,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2333
 }
 ```
 ![](https://user-images.githubusercontent.com/30754849/37476016-01a9c9ce-28af-11e8-8a91-6c8b750d1853.png)  
-Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@104.223.56.187:2334`
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2334`
 
 ## Telegram专用SOCKS5代理 / SOCKS5 Proxies for Telegram
 [socks5-1]: https://t.me/socks?server=tgsocks5-1.googlehosts.org&port=2333&user=googlehosts&pass=socks5
