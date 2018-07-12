@@ -107,48 +107,48 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.or
 Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2334`
 
 ## Telegram专用SOCKS5代理 / SOCKS5 Proxies for Telegram
-[socks5-1]: https://t.me/socks?server=tgsocks5-1.googlehosts.org&port=2333&user=googlehosts&pass=socks5
-[socks5-2]: https://t.me/socks?server=tgsocks5-2.googlehosts.org&port=2333&user=googlehosts&pass=socks5
-[socks5-3]: https://t.me/socks?server=tgsocks5-3.googlehosts.org&port=2333&user=googlehosts&pass=socks5
-[socks5-4]: https://t.me/socks?server=tgsocks5-4.googlehosts.org&port=2333&user=googlehosts&pass=socks5
-[socks5-5]: https://t.me/socks?server=tgsocks5-5.googlehosts.org&port=2333&user=googlehosts&pass=socks5
-[socks5-6]: https://t.me/socks?server=tgsocks5-6.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-1]: https://t.me/socks?server=tg-1.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-2]: https://t.me/socks?server=tg-2.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-3]: https://t.me/socks?server=tg-3.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-4]: https://t.me/socks?server=tg-4.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-5]: https://t.me/socks?server=tg-5.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-6]: https://t.me/socks?server=tg-6.googlehosts.org&port=2333&user=googlehosts&pass=socks5
 [socks5-8]: https://t.me/socks?server=pending&port=2333&user=googlehosts&pass=socks5
-[socks5-9]: https://t.me/socks?server=tgsocks5-9.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-9]: https://t.me/socks?server=tg-9.googlehosts.org&port=2333&user=googlehosts&pass=socks5
 **注意**：这些代理只能用于访问Telegram，无法用于访问其他服务（服务器已作出限制）。  
 **NOTE**: These proxies are only designed for Telegram and are NOT for any other uses (server-side restrictions applied).  
 
 ### 第一组配置 / Server 1
 [点此自动设置 / Click here to configure automatically][socks5-1]
-> 服务器/服务器地址（Server/Hostname）：tgsocks5-1.googlehosts.org  
+> 服务器/服务器地址（Server/Hostname）：tg-1.googlehosts.org  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
   密码（Password）：socks5  
 
 ### 第二组配置 / Server 2
 [点此自动设置 / Click here to configure automatically][socks5-2]
-> 服务器/服务器地址（Server/Hostname）：tgsocks5-2.googlehosts.org  
+> 服务器/服务器地址（Server/Hostname）：tg-2.googlehosts.org  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
   密码（Password）：socks5  
 
 ### 第三组配置 / Server 3
 [点此自动设置 / Click here to configure automatically][socks5-3]
-> 服务器/服务器地址（Server/Hostname）：tgsocks5-3.googlehosts.org  
+> 服务器/服务器地址（Server/Hostname）：tg-3.googlehosts.org  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
   密码（Password）：socks5  
 
 ### 第四组配置 / Server 4
 [点此自动设置 / Click here to configure automatically][socks5-4]
-> 服务器/服务器地址（Server/Hostname）：tgsocks5-4.googlehosts.org  
+> 服务器/服务器地址（Server/Hostname）：tg-4.googlehosts.org  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
   密码（Password）：socks5  
 
 ### 第五组配置 / Server 5
 [点此自动设置 / Click here to configure automatically][socks5-5]
-> 服务器/服务器地址（Server/Hostname）：tgsocks5-5.googlehosts.org  
+> 服务器/服务器地址（Server/Hostname）：tg-5.googlehosts.org  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
   密码（Password）：socks5  
@@ -156,7 +156,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.or
 ### 第六组配置 / Server 6
 #### 为中国大陆用户优化 / Optimized for mainland Chinese users
 [点此自动设置 / Click here to configure automatically][socks5-6]
-> 服务器/服务器地址（Server/Hostname）：tgsocks5-6.googlehosts.org  
+> 服务器/服务器地址（Server/Hostname）：tg-6.googlehosts.org  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
   密码（Password）：socks5
@@ -172,7 +172,7 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.or
 ### 第九组配置 / Server 9
 #### 为俄罗斯用户优化 / Optimized for Russian users
 [点此自动设置 / Click here to configure automatically][socks5-9]
-> 服务器/服务器地址（Server/Hostname）：tgsocks5-9.googlehosts.org  
+> 服务器/服务器地址（Server/Hostname）：tg-9.googlehosts.org  
   端口（Port）：2333  
   用户名（Username）：googlehosts  
   密码（Password）：socks5
