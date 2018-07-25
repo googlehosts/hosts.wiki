@@ -9,5 +9,5 @@ All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHu
 - All results are authoritative, this means we do NOT provide proxy services with our DNS. 
 - We use 119.29.29.29 (for sites in mainland China) and 8.8.8.8 (for rest of them) as our sources. We also support EDNS and DNSSEC.
 
-> Main server：140.143.226.193
+> Main server：140.143.226.193  
   Backup server：120.132.13.50
