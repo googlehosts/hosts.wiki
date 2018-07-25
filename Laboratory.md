@@ -17,3 +17,56 @@ All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHu
 - All servers do not accept ICMP messages (a.k.a. the `ping` command). For latency tests please use `tcpping` or `hping3` instead.
 - All servers are compatible with [Outline](https://s3.amazonaws.com/outline-vpn/index.html) app by Google Jigsaw, just copy the access key (starting with `ss://`) under the QR code and you should be good to go. If you're using official shadowsocks clients, we still recommend the QR code instead, as access keys doesn't contain configurations to the obfuscation plugin.
 - This configuration enables the `simple-obfs` plugin by default, make sure it is installed on your system ([Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)); otherwise please disable it (not recommended).  
+### Server 1
+**Optimized for China Unicom / China Mobile**
+```
+{
+    "server":"ss-1.googlehosts.org",
+    "server_port":2333,
+    "password":"googlehosts",
+    "method":"chacha20-ietf-poly1305",
+    "plugin": "obfs-local",
+    "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
+}
+```
+![](https://user-images.githubusercontent.com/12861134/41191763-a833c28a-6c26-11e8-95de-16d9bcea6d8d.png)  
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-1.googlehosts.org:2333`
+```
+{
+    "server":"ss-1.googlehosts.org",
+    "server_port":2334,
+    "password":"googlehosts",
+    "method":"chacha20-ietf-poly1305",
+    "plugin": "obfs-local",
+    "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
+}
+```
+![](https://user-images.githubusercontent.com/12861134/41191836-f6dc15f8-6c27-11e8-9378-0dbbfea29290.png)  
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-1.googlehosts.org:2334`
+
+### Server 2
+**Optimized for China Telecom / China Unicom**
+```
+{
+    "server":"ss-2.googlehosts.org",
+    "server_port":2333,
+    "password":"googlehosts",
+    "method":"chacha20-ietf-poly1305",
+    "plugin": "obfs-local",
+    "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
+}
+```
+![](https://user-images.githubusercontent.com/12861134/41191954-8c8965c8-6c29-11e8-884d-cd31ad49fe58.png)  
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2333`
+```
+{
+    "server":"ss-2.googlehosts.org",
+    "server_port":2334,
+    "password":"googlehosts",
+    "method":"chacha20-ietf-poly1305",
+    "plugin": "obfs-local",
+    "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
+}
+```
+![](https://user-images.githubusercontent.com/12861134/41191994-56ce8f5c-6c2a-11e8-80fb-b83ab5764bb2.png)  
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2334`
