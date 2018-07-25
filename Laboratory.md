@@ -70,3 +70,100 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.or
 ```
 ![](https://user-images.githubusercontent.com/12861134/41191994-56ce8f5c-6c2a-11e8-80fb-b83ab5764bb2.png)  
 Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2334`
+
+### Server 3
+**Optimized for China Telecom**
+```
+{
+    "server":"ss-3.googlehosts.org",
+    "server_port":2333,
+    "password":"googlehosts",
+    "method":"chacha20-ietf-poly1305",
+    "plugin": "obfs-local",
+    "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"
+}
+```
+![](https://user-images.githubusercontent.com/12861134/41192143-463afad4-6c2c-11e8-99e6-1bbb6a44c3c0.png)  
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2333`
+```
+{
+    "server":"ss-3.googlehosts.org",
+    "server_port":2334,
+    "password":"googlehosts",
+    "method":"chacha20-ietf-poly1305",
+    "plugin": "obfs-local",
+    "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"
+}
+```
+![](https://user-images.githubusercontent.com/12861134/41192150-6c053fb8-6c2c-11e8-8d72-335dad9a56fb.png)  
+Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2334`
+
+## SOCKS5 Proxies for Telegram
+[socks5-1]: https://t.me/socks?server=tg-1.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-2]: https://t.me/socks?server=tg-2.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-3]: https://t.me/socks?server=tg-3.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-4]: https://t.me/socks?server=tg-4.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-5]: https://t.me/socks?server=tg-5.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-6]: https://t.me/socks?server=tg-6.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-8]: https://t.me/socks?server=pending&port=2333&user=googlehosts&pass=socks5
+[socks5-9]: https://t.me/socks?server=tg-9.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+**NOTE**: These proxies are only designed for Telegram and are NOT for any other uses (server-side restrictions applied).  
+
+### Server 1
+[Click here to configure automatically][socks5-1]
+> Server/Hostname:tg-1.googlehosts.org  
+  Port:2333  
+  Username:googlehosts  
+  Password:socks5  
+
+### Server 2
+[Click here to configure automatically][socks5-2]
+> Server/Hostname:tg-2.googlehosts.org  
+  Port:2333  
+  Username:googlehosts  
+  Password:socks5  
+
+### Server 3
+[Click here to configure automatically][socks5-3]
+> Server/Hostname:tg-3.googlehosts.org  
+  Port:2333  
+  Username:googlehosts  
+  Password:socks5  
+
+### Server 4
+[Click here to configure automatically][socks5-4]
+> Server/Hostname:tg-4.googlehosts.org  
+  Port:2333  
+  Username:googlehosts  
+  Password:socks5  
+
+### Server 5
+[Click here to configure automatically][socks5-5]
+> Server/Hostname:tg-5.googlehosts.org  
+  Port:2333  
+  Username:googlehosts  
+  Password:socks5  
+
+### Server 6
+#### Optimized for mainland Chinese users
+[Click here to configure automatically][socks5-6]
+> Server/Hostname:tg-6.googlehosts.org  
+  Port:2333  
+  Username:googlehosts  
+  Password:socks5  
+
+### Server 7
+#### Optimized for Iranian users
+> Server/Hostname:HTTP PROXY:185.122.58.249  
+  Port:80
+
+### Server 8
+**This server has retired.** 
+
+### Server 9
+#### Optimized for Russian users
+[Click here to configure automatically][socks5-9]
+> Server/Hostname:tg-9.googlehosts.org  
+  Port:2333  
+  Username:googlehosts  
+  Password:socks5  
