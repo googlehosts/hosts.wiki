@@ -2,24 +2,6 @@
 [telegram-group-link]: https://t.me/googlehosts
 如果您是第一次使用 Telegram，请[点此了解如何注册](#%E6%88%91%E6%98%AF%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BD%BF%E7%94%A8-telegram)。
 
-# 公益 SOCKS5 代理 / Public SOCKS5 Proxies
-
-此处提供的公益 SOCKS5 代理由 @lrinQVQ 维护（[Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)），**只能用于访问 Telegram**，无法用于访问其他服务（服务器已作出限制）。  
-All SOCKS5 proxies provided here are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)); **they're only designed for Telegram** and are NOT for any other uses (server-side restrictions applied).  
-建议您关注我们的 [Telegram 频道](https://t.me/googlehostsnews)以获取最新更新和维护通知。  
-Please also subscribe to our [Telegram channel](https://t.me/googlehosts_news) for updates and maintenance notices.  
-如果您已经在使用 Telegram，您也可以：  
-If you are already using Telegram, you can also:
-- Android 版：在“设置”（Settings）→“数据和存储”（Data and Storage）→“代理设置”（Proxy Settings）中手动设置。请记得勾选“使用代理服务器”（Use proxy settings）。  
-  Android version: set up manually at Settings → Data and Storage → Proxy Settings. Make sure you've checked "Use proxy settings".
-- 桌面版：左上角菜单→“设置”（Settings）→点击“高级设置”（Advanced Settings）下的“连接类型”（Connection type）右侧的链接→选中“通过 SOCKS5 代理”（TCP with custom socks5-proxy），然后按照下方信息手动设置。  
-  Desktop version: "Menu" button on the top-left → Settings → Click the link next to "Connection type" under "Advanced Settings" → Select "TCP with custom socks5-proxy", then set up with the information below accordingly.
-
-_此处的内容已转移至 wiki [“实验室”](https://github.com/googlehosts/hosts/wiki/%E5%AE%9E%E9%AA%8C%E5%AE%A4#telegram%E4%B8%93%E7%94%A8socks5%E4%BB%A3%E7%90%86)页面。  
-Contents here have moved to the ["Laboratory"](https://github.com/googlehosts/hosts/wiki/Laboratory#socks5-proxies-for-telegram) page of this wiki._
-
-# 我是第一次使用 Telegram
-
 ## 安装
 ### Android 版
 如果您有条件，您应当[前往 Google Play 下载官方 Android 应用](https://play.google.com/store/apps/details?id=org.telegram.messenger)。  
