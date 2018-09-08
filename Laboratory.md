@@ -99,71 +99,125 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.or
 Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2334`
 
 ## SOCKS5 Proxies for Telegram
-[socks5-1]: https://t.me/socks?server=tg-1.googlehosts.org&port=2333&user=googlehosts&pass=socks5
-[socks5-2]: https://t.me/socks?server=tg-2.googlehosts.org&port=2333&user=googlehosts&pass=socks5
-[socks5-3]: https://t.me/socks?server=tg-3.googlehosts.org&port=2333&user=googlehosts&pass=socks5
-[socks5-4]: https://t.me/socks?server=tg-4.googlehosts.org&port=2333&user=googlehosts&pass=socks5
-[socks5-5]: https://t.me/socks?server=tg-5.googlehosts.org&port=2333&user=googlehosts&pass=socks5
-[socks5-6]: https://t.me/socks?server=tg-6.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-1]: https://t.me/socks?server=tg-1.googlehosts.org&port=2334&user=googlehosts&pass=socks5
+[socks5-2]: https://t.me/socks?server=tg-2.googlehosts.org&port=2334&user=googlehosts&pass=socks5
+[socks5-3]: https://t.me/socks?server=tg-3.googlehosts.org&port=2334&user=googlehosts&pass=socks5
+[socks5-4]: https://t.me/socks?server=tg-4.googlehosts.org&port=2334&user=googlehosts&pass=socks5
+[socks5-5]: https://t.me/socks?server=tg-5.googlehosts.org&port=2334&user=googlehosts&pass=socks5
+[socks5-6]: https://t.me/socks?server=tg-6.googlehosts.org&port=2334&user=googlehosts&pass=socks5
 [socks5-8]: https://t.me/socks?server=pending&port=2333&user=googlehosts&pass=socks5
-[socks5-9]: https://t.me/socks?server=tg-9.googlehosts.org&port=2333&user=googlehosts&pass=socks5
+[socks5-9]: https://t.me/socks?server=pending&port=2333&user=googlehosts&pass=socks5
+[mtp-1]: https://t.me/proxy?server=23.95.9.4&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
+[mtp-2]: https://t.me/proxy?server=185.200.34.198&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
+[mtp-3]: https://t.me/proxy?server=107.174.205.58&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
+[mtp-4]: https://t.me/proxy?server=185.200.34.209&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
+[mtp-5]: https://t.me/proxy?server=107.174.203.60&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
+[mtp-6]: https://t.me/proxy?server=45.124.64.82&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
+[mtp-7]: https://t.me/proxy?server=172.86.72.19&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
+[mtp-8]: https://t.me/proxy?server=185.122.58.249&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
+
 **NOTE**: These proxies are only designed for Telegram and are NOT for any other uses (server-side restrictions applied).  
 
 ### Server 1
+#### SOCKS5
 [Click here to configure automatically][socks5-1]
 > Server/Hostname:tg-1.googlehosts.org  
-  Port:2333  
+  Port:2334  
   Username:googlehosts  
   Password:socks5  
+
+#### Mtprotoproxy
+[Click here to configure automatically][mtp-1]
+> Server/Hostname： 107.174.205.58  
+  Port：2335  
+  Secret:11420F158FF9E8453BD7D082E2CDCEEA  
 
 ### Server 2
+#### SOCKS5
 [Click here to configure automatically][socks5-2]
 > Server/Hostname:tg-2.googlehosts.org  
-  Port:2333  
+  Port:2334  
   Username:googlehosts  
   Password:socks5  
+
+#### Mtprotoproxy
+[Click here to configure automatically][mtp-2]
+> Server/Hostname： 185.200.34.198  
+  Port：2335  
+  Secret:11420F158FF9E8453BD7D082E2CDCEEA  
 
 ### Server 3
+#### SOCKS5
 [Click here to configure automatically][socks5-3]
 > Server/Hostname:tg-3.googlehosts.org  
-  Port:2333  
+  Port:2334  
   Username:googlehosts  
   Password:socks5  
+
+#### Mtprotoproxy
+[Click here to configure automatically][mtp-3]
+> Server/Hostname： 107.174.205.58  
+  Port：2335  
+  Secret:11420F158FF9E8453BD7D082E2CDCEEA  
 
 ### Server 4
+#### SOCKS5
 [Click here to configure automatically][socks5-4]
 > Server/Hostname:tg-4.googlehosts.org  
-  Port:2333  
+  Port:2334  
   Username:googlehosts  
   Password:socks5  
 
+#### Mtprotoproxy
+[Click here to configure automatically][mtp-4]
+> Server/Hostname： 185.200.34.209  
+  Port：2335  
+  Secret:11420F158FF9E8453BD7D082E2CDCEEA  
+
 ### Server 5
+#### SOCKS5
 [Click here to configure automatically][socks5-5]
 > Server/Hostname:tg-5.googlehosts.org  
-  Port:2333  
+  Port:2334  
   Username:googlehosts  
   Password:socks5  
+
+#### Mtprotoproxy
+[Click here to configure automatically][mtp-5]
+> Server/Hostname： 107.174.203.60  
+  Port：2335  
+  Secret:11420F158FF9E8453BD7D082E2CDCEEA  
 
 ### Server 6
 #### Optimized for mainland Chinese users
+###### SOCKS5
 [Click here to configure automatically][socks5-6]
 > Server/Hostname:tg-6.googlehosts.org  
-  Port:2333  
+  Port:2334  
   Username:googlehosts  
   Password:socks5  
 
+###### Mtprotoproxy
+[点此自动设置][mtp-6]
+> Server/Hostname： 45.124.64.82  
+  Port：2335  
+  Secret:11420F158FF9E8453BD7D082E2CDCEEA  
+
+###### Mtprotoproxy
+[点此自动设置][mtp-7]
+> Server/Hostname： 172.86.72.19  
+  Port：2335  
+  Secret:11420F158FF9E8453BD7D082E2CDCEEA  
+
 ### Server 7
 #### Optimized for Iranian users
-> Server/Hostname:HTTP PROXY:185.122.58.249  
-  Port:80
+###### Mtprotoproxy
+> Server/Hostname： 185.122.58.249  
+  Port：2335  
+  Secret:11420F158FF9E8453BD7D082E2CDCEEA  
 
 ### Server 8
 **This server has retired.** 
 
 ### Server 9
-#### Optimized for Russian users
-[Click here to configure automatically][socks5-9]
-> Server/Hostname:tg-9.googlehosts.org  
-  Port:2333  
-  Username:googlehosts  
-  Password:socks5  
+**This server has retired.** 
