@@ -198,13 +198,13 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.or
   Password:socks5  
 
 ###### Mtprotoproxy
-[点此自动设置][mtp-6]
+[Click here to configure automatically][mtp-6]
 > Server/Hostname： 45.124.64.82  
   Port：2335  
   Secret:11420F158FF9E8453BD7D082E2CDCEEA  
 
 ###### Mtprotoproxy
-[点此自动设置][mtp-7]
+[Click here to configure automatically][mtp-7]
 > Server/Hostname： 172.86.72.19  
   Port：2335  
   Secret:11420F158FF9E8453BD7D082E2CDCEEA  
@@ -212,10 +212,13 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.or
 ### Server 7
 #### Optimized for Iranian users
 ###### Mtprotoproxy
+[Click here to configure automatically][mtp-8]
 > Server/Hostname： 185.122.58.249  
   Port：2335  
   Secret:11420F158FF9E8453BD7D082E2CDCEEA  
 
+[Click here to configure automatically][mtp-9]
+[Click here to configure automatically(IPV6)][mtp6-9]
 > Server/Hostname： 103.105.48.234/2a06:82c2:0:1272::1  
   Port：2335  
   Secret:11420F158FF9E8453BD7D082E2CDCEEA  
