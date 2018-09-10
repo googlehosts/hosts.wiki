@@ -113,6 +113,8 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.or
 [mtp-6]: https://t.me/proxy?server=45.124.64.82&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
 [mtp-7]: https://t.me/proxy?server=172.86.72.19&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
 [mtp-8]: https://t.me/proxy?server=185.122.58.249&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
+[mtp-9]: https://t.me/proxy?server=103.105.48.234&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
+[mtp6-9]: https://t.me/proxy?server=2a06:82c2:0:1272::1&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
 
 **NOTE**: These proxies are only designed for Telegram and are NOT for any other uses (server-side restrictions applied).  
 
