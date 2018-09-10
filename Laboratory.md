@@ -214,6 +214,10 @@ Outline `ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.or
   Port：2335  
   Secret:11420F158FF9E8453BD7D082E2CDCEEA  
 
+> Server/Hostname： 103.105.48.234/2a06:82c2:0:1272::1  
+  Port：2335  
+  Secret:11420F158FF9E8453BD7D082E2CDCEEA  
+
 ### Server 8
 **This server has retired.** 
 
