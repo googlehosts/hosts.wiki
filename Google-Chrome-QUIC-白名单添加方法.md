@@ -11,7 +11,7 @@ ipv6.google.com
 - 下面以同时使用 `ipv4.google.com` 和 `ipv6.google.com` 两个域名的情况为例，如您需要使用更多域名，请照此进行调整。
 
 ## TL;DR
-`google-chrome --quic-host-whitelist="https://ipv4.google.com" --quic-host-whitelist="https://ipv6.google.com"`
+`google-chrome --quic-host-whitelist="https://ipv4.google.com" --quic-host-whitelist="https://ipv6.google.com" "https://ipv4.google.com"`
 
 ## Android
 1. 访问 `chrome://flags/#enable-command-line-on-non-rooted-devices` 并将高亮选项（command line on non-rooted devices）设置为 Enabled。
