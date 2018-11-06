@@ -1,8 +1,8 @@
 - 本教程仅适用于以下 Google 相关域名：
-www.google.com
+```www.google.com
 ipv4.google.com
 ipv6.google.com
-*.youtube.com
+*.youtube.com```
 访问其他 Google 相关域名无需按本教程设置。
 - 由于 Apple 的限制，以上域名在 iOS 平台一律无法使用，本教程亦不适用于 iOS 平台。
 - 请确保您的 Google Chrome 版本为 55 或更高。
