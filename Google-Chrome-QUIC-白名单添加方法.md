@@ -1,5 +1,6 @@
 - 本教程仅适用于以下 Google 相关域名：
-```www.google.com
+```
+www.google.com
 ipv4.google.com
 ipv6.google.com
 *.youtube.com
