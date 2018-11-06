@@ -21,7 +21,7 @@ ipv6.google.com
   `adb shell vi  /data/local/tmp/chrome-command-line`  
   然后按一下 I 键。
 3. 粘贴如下内容：  
-`google-chrome --quic-host-whitelist="https://ipv4.google.com" --quic-host-whitelist="https://ipv6.google.com"`  
+`google-chrome --quic-host-whitelist="https://ipv4.google.com" --quic-host-whitelist="https://ipv6.google.com" "https://ipv4.google.com"`  
 未 ROOT 的用户，请轻按一下鼠标右键即可粘贴。
 4. 保存文件。未 ROOT 的用户，请先按 Esc 键，然后输入 `:wq` 并回车。
 5. 强制终止 Google Chrome 应用，然后再次启动它。
