@@ -15,7 +15,7 @@ www.google.com.hk
 
 ## TL;DR
 ```
-google-chrome --quic-host-whitelist="https://www.google.com.hk" "https://www.google.com.hk"
+google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
 ```
 
 ## Windows
@@ -26,9 +26,9 @@ google-chrome --quic-host-whitelist="https://www.google.com.hk" "https://www.goo
 
 3. 找到“目标”文本框，在原有内容的**后面**粘贴如下内容（注意**不是替换**以及**开头的空格**）：  
 ```
- --quic-host-whitelist="https://www.google.com.hk" "https://www.google.com.hk"
+ --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
 ```  
-_例如，原先的内容是 `"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe"`，则修改后的内容应为 `"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --quic-host-whitelist="https://www.google.com.hk" "https://www.google.com.hk"`。_  
+_例如，原先的内容是 `"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe"`，则修改后的内容应为 `"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"`。_  
 
 ![](https://user-images.githubusercontent.com/15853348/48111101-d1eaf280-e28a-11e8-8665-1b878f96d5b9.png)
 
@@ -41,12 +41,12 @@ _例如，原先的内容是 `"C:\Program Files (x86)\Google\Chrome\Application\
   1. 使用支持 ROOT 权限访问的文件浏览器在 `/data/local/tmp/` 目录下创建一个名为 `chrome-command-line` 的文件。
   2. 粘贴如下内容并保存文件：  
 ```
-google-chrome --quic-host-whitelist="https://www.google.com.hk" "https://www.google.com.hk"
+google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
 ```  
 - 未 ROOT：
   下载一个终端模拟器，然后执行如下命令：  
 ```
-echo 'google-chrome --quic-host-whitelist=\"https://www.google.com.hk\" \"https://www.google.com.hk\"' > /data/local/tmp/chrome-command-line
+echo 'google-chrome --quic-host-whitelist=\"https://www.google.com.hk\" --origin-to-force-quic-on=www.google.com.hk:443 \"https://www.google.com.hk\"' > /data/local/tmp/chrome-command-line
 ```  
 3. 强制终止 Google Chrome 应用，然后再次启动它。
 4. 访问 `chrome://version` 并检查 Command Line 一行是否含有上述粘贴的内容。如果操作正确但仍未显示，请尝试再次强制终止并启动。
