@@ -28,7 +28,14 @@ google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-forc
 ```
  --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
 ```  
-_例如，原先的内容是 `"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe"`，则修改后的内容应为 `"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"`。_  
+例如，原先的内容是  
+```
+"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe"
+```  
+则修改后的内容应为  
+```
+"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
+```
 
 ![](https://user-images.githubusercontent.com/15853348/48111101-d1eaf280-e28a-11e8-8665-1b878f96d5b9.png)
 
