@@ -46,8 +46,9 @@ _例如，原先的内容是 `"C:\Program Files (x86)\Google\Chrome\Application\
 3. 粘贴如下内容：  
 ```
 google-chrome --quic-host-whitelist="https://ipv4.google.com" --quic-host-whitelist="https://ipv6.google.com" "https://ipv4.google.com"
-```  
-未 ROOT 的用户，请轻按一下鼠标右键即可粘贴。
+```
+未 ROOT 的用户，单击鼠标右键即可粘贴。
+
 4. 保存文件。未 ROOT 的用户，请先按 Esc 键，然后输入 `:wq` 并回车。
 5. 强制终止 Google Chrome 应用，然后再次启动它。
 6. 访问 `chrome://version` 并检查 Command Line 一行是否含有上述粘贴的内容。如果操作正确但仍未显示，请尝试再次强制终止并启动。
