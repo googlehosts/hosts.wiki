@@ -44,9 +44,9 @@ _例如，原先的内容是 `"C:\Program Files (x86)\Google\Chrome\Application\
 google-chrome --quic-host-whitelist="https://www.google.com.hk" "https://www.google.com.hk"
 ```  
 - 未 ROOT：
-  进入系统设置中的“开发者选项”，并启用 “USB 调试”，将设备连接至电脑，安装好 adb 后执行如下命令：  
+  下载一个终端模拟器，然后执行如下命令：  
 ```
-adb shell "echo 'google-chrome --quic-host-whitelist=\"https://www.google.com.hk\" \"https://www.google.com.hk\"' > /data/local/tmp/chrome-command-line"
+echo 'google-chrome --quic-host-whitelist=\"https://www.google.com.hk\" \"https://www.google.com.hk\"' > /data/local/tmp/chrome-command-line
 ```  
 3. 强制终止 Google Chrome 应用，然后再次启动它。
 4. 访问 `chrome://version` 并检查 Command Line 一行是否含有上述粘贴的内容。如果操作正确但仍未显示，请尝试再次强制终止并启动。
