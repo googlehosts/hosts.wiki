@@ -51,7 +51,7 @@ google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-forc
 google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
 ```  
 - 未 ROOT，但是有带终端的第三方 recovery（例如 TWRP）：  
-  重启设备进入 recovery 并打开终端，然后执行如下命令：
+  重启设备进入 recovery 并打开终端，确保 /data 分区已正确挂载，然后执行如下命令并重启：
 ```
 echo 'google-chrome --quic-host-whitelist=\"https://www.google.com.hk\" --origin-to-force-quic-on=www.google.com.hk:443 \"https://www.google.com.hk\"' > /data/local/tmp/chrome-command-line
 ```
