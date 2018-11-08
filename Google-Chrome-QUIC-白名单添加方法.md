@@ -20,10 +20,8 @@ google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-forc
 
 ## Windows
 1. 找到 Google Chrome 的快捷方式。如果没有，请找到 Google Chrome 的安装目录，右键 chrome.exe 并新建一个。
-2. 右键单击快捷方式，选择“属性”→“快捷方式”选项卡。
-  
+2. 右键单击快捷方式，选择“属性”→“快捷方式”选项卡。  
 ![](https://user-images.githubusercontent.com/15853348/48111006-55581400-e28a-11e8-8e0f-4e4283f0cd4b.png)
-
 3. 找到“目标”文本框，在原有内容的**后面**粘贴如下内容（注意**不是替换**以及**开头的空格**）：  
 ```
  --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
@@ -36,9 +34,7 @@ google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-forc
 ```
 "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
 ```
-
 ![](https://user-images.githubusercontent.com/15853348/48111101-d1eaf280-e28a-11e8-8665-1b878f96d5b9.png)
-
 4. 单击“确定”保存设置，然后使用此快捷方式启动 Google Chrome。
 
 ## Android
