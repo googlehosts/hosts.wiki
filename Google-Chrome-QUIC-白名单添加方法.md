@@ -50,10 +50,17 @@ google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-forc
 ```
 google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
 ```  
-- 未 ROOT：
-  下载一个终端模拟器，然后执行如下命令：  
+- 未 ROOT，但是有带终端的第三方 recovery（例如 TWRP）：  
+  重启设备进入 recovery 并打开终端，然后执行如下命令：
 ```
 echo 'google-chrome --quic-host-whitelist=\"https://www.google.com.hk\" --origin-to-force-quic-on=www.google.com.hk:443 \"https://www.google.com.hk\"' > /data/local/tmp/chrome-command-line
+```
+- 未 ROOT，也没有带终端的第三方 recovery：
+  1. 启用系统设置的“开发者选项”并启用其中的“USB 调试”。
+  2. 在电脑上安装好 ADB 和相应的驱动。
+  3. 将设备连接至电脑，并在设备上同意授权（如果有），然后打开命令行窗口或终端并执行如下命令：  
+```
+adb shell "echo 'google-chrome --quic-host-whitelist=\"https://www.google.com.hk\" --origin-to-force-quic-on=www.google.com.hk:443 \"https://www.google.com.hk\"' > /data/local/tmp/chrome-command-line"
 ```  
 3. 强制终止 Google Chrome 应用，然后再次启动它。
 4. 访问 `chrome://version` 并检查 Command Line 一行是否含有上述粘贴的内容。如果操作正确但仍未显示，请尝试再次强制终止并启动。
