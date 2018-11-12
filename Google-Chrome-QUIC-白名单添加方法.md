@@ -61,5 +61,9 @@ echo 'google-chrome --quic-host-whitelist=\"https://www.google.com.hk\" --origin
 adb shell "echo 'google-chrome --quic-host-whitelist=\"https://www.google.com.hk\" --origin-to-force-quic-on=www.google.com.hk:443 \"https://www.google.com.hk\"' > /data/local/tmp/chrome-command-line"
 ```  
 3. **强制终止 Google Chrome 应用**，然后再次启动它。
-4. 访问 `chrome://version` 并检查 Command Line 一行是否含有上述粘贴的内容。如果操作正确但仍未显示，请尝试再次强制终止并启动。
-5. 如果确认 Command Line 一行含有上述粘贴的内容，但仍然无法连接，请新建一个选项卡并访问适用域名中的任何一个，然后不要切换或关闭选项卡，直接强制终止并启动。
+
+### 问题诊断
+1. 提示“您目前处于离线状态”  
+   请使用其他页面进行测试，例如[这个页面](https://www.google.com.hk/teapot)（直连成功后可以看见一个茶壶）。成功直连后再测试搜索。
+2. 错误代码 ERR_CONNECTION_RESET。  
+   访问 `chrome://version` 并检查 Command Line 一行是否含有上述命令中出现的命令行参数（您应该可以看到诸如 `--quic-host-whitelist=https://www.google.com.hk` 之类的字样）。只有在正确显示命令行参数之后才可直连。如果您已正确执行上述命令且没有报错，但命令行参数没有显示，请再次尝试强制终止应用并启动。
