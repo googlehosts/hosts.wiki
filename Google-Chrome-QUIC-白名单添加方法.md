@@ -10,7 +10,8 @@ www.google.com.hk
 ```
 <!-- 访问其他 Google 相关域名无需按本教程设置。 -->
 - 由于 Apple 的限制，以上域名在 iOS 平台一律无法使用，本教程亦不适用于 iOS 平台。
-- 请确保您的 Google Chrome 版本为 55 或更高，并已经访问过 `chrome://flags/#enable-quic` 将 Experimental QUIC protocol 设置为 Enabled。[点此下载最新版 Google Chrome](https://www.google.cn/chrome/)
+- 请确保您已更新 hosts 至最新版。
+- 请确保您的 Google Chrome 为官方原装完整版，版本为 55 或更高，并已经访问过 `chrome://flags/#enable-quic` 将 Experimental QUIC protocol 设置为 Enabled。**Chromium 以及任何基于 Chromium 开发的其他浏览器，由于默认配置以及可能的功能删减问题，我们不提供任何支持（即便它们理论上也可访问）。为保证测试效果，请使用官方渠道下载安装的 Google Chrome 进行测试。**[点此下载最新版 Google Chrome](https://www.google.cn/chrome/)
 - 如您不需要使用所有域名，请自行删减命令行参数。
 
 ## TL;DR
@@ -35,7 +36,8 @@ google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-forc
 "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
 ```
 ![](https://user-images.githubusercontent.com/15853348/48111101-d1eaf280-e28a-11e8-8665-1b878f96d5b9.png)
-4. 单击“确定”保存设置，然后使用此快捷方式启动 Google Chrome。
+4. 单击“确定”保存设置。
+5. 如果此时仍有打开的 Google Chrome 窗口或任何 Google Chrome 进程（包括后台进程），**请全部关闭（必要时请重启系统）**，然后使用此快捷方式启动 Google Chrome。
 
 ## Android
 1. 访问 `chrome://flags/#enable-command-line-on-non-rooted-devices` 并将高亮选项（Enable command line on non-rooted devices）设置为 Enabled。
@@ -58,6 +60,6 @@ echo 'google-chrome --quic-host-whitelist=\"https://www.google.com.hk\" --origin
 ```
 adb shell "echo 'google-chrome --quic-host-whitelist=\"https://www.google.com.hk\" --origin-to-force-quic-on=www.google.com.hk:443 \"https://www.google.com.hk\"' > /data/local/tmp/chrome-command-line"
 ```  
-3. 强制终止 Google Chrome 应用，然后再次启动它。
+3. **强制终止 Google Chrome 应用**，然后再次启动它。
 4. 访问 `chrome://version` 并检查 Command Line 一行是否含有上述粘贴的内容。如果操作正确但仍未显示，请尝试再次强制终止并启动。
 5. 如果确认 Command Line 一行含有上述粘贴的内容，但仍然无法连接，请新建一个选项卡并访问适用域名中的任何一个，然后不要切换或关闭选项卡，直接强制终止并启动。
