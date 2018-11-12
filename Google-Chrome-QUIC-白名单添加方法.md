@@ -65,5 +65,7 @@ adb shell "echo 'google-chrome --quic-host-whitelist=\"https://www.google.com.hk
 ### 问题诊断
 1. 提示“您目前处于离线状态”  
    请使用其他页面进行测试，例如[这个页面](https://www.google.com.hk/teapot)（直连成功后可以看见一个茶壶）。成功直连后再测试搜索。
-2. 错误代码 ERR_CONNECTION_RESET。  
+2. 错误代码 ERR_CONNECTION_RESET  
    访问 `chrome://version` 并检查 Command Line 一行是否含有上述命令中出现的命令行参数（您应该可以看到诸如 `--quic-host-whitelist=https://www.google.com.hk` 之类的字样）。只有在正确显示命令行参数之后才可直连。如果您已正确执行上述命令且没有报错，但命令行参数没有显示，请再次尝试强制终止应用并启动。
+3. 错误代码 ERR_QUIC_PROTOCOL_ERROR  
+   请确保 hosts 已更新至最新版。
