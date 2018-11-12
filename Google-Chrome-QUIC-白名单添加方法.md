@@ -36,7 +36,7 @@ google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-forc
 "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
 ```
 ![](https://user-images.githubusercontent.com/15853348/48111101-d1eaf280-e28a-11e8-8665-1b878f96d5b9.png)
-4. 单击“确定”保存设置。
+4. 单击“确定”保存设置。  
 5. 如果此时仍有打开的 Google Chrome 窗口或任何 Google Chrome 进程（包括后台进程），**请全部关闭（必要时请重启系统）**，然后使用此快捷方式启动 Google Chrome。
 
 ## Android
