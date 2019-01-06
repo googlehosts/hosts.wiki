@@ -36,3 +36,28 @@ google-chrome --quic-host-whitelist="https://103.124.106.174" --origin-to-force-
   1. 使用支持ROOT权限访问的文件浏览器在 `/data/local/tmp/` 目录下创建一个名为 `chrome-command-line` 的文件。
   2. 粘贴如下内容并保存文件：  
 ```
+chrome --quic-host-whitelist="https://103.124.106.174" --origin-to-force-quic-on=103.124.106.174:443
+```  
+- 未ROOT，但是有带终端的第三方recovery（例如TWRP）：  
+  重启设备进入recovery并打开终端，确保 `/data` 分区已正确挂载，然后执行如下命令并重启：
+```
+echo 'chrome --quic-host-whitelist=\"https://103.124.106.174\" --origin-to-force-quic-on=103.124.106.174:443' > /data/local/tmp/chrome-command-line
+```
+- 未ROOT，也没有带终端的第三方recovery：
+  1. 启用系统设置的“开发者选项”并启用其中的“USB 调试”。
+  2. 在电脑上安装好ADB和相应的驱动。
+  3. 将设备连接至电脑，并在设备上同意授权（如果有），然后打开命令行窗口或终端并执行如下命令：  
+```
+adb shell "echo 'chrome --quic-host-whitelist=\"https://103.124.106.174\" --origin-to-force-quic-on=103.124.106.174:443' > /data/local/tmp/chrome-command-line"
+```  
+3. **强制终止Google Chrome应用**，然后再次启动它。
+
+### 问题诊断
+1. 提示“您目前处于离线状态”  
+   请使用其他页面进行测试，例如[这个页面](https://www.google.com.hk/teapot)（直连成功后可以看见一个茶壶）。成功直连后再测试搜索。
+2. 错误代码ERR_CONNECTION_RESET  
+   访问 `chrome://version` 并检查Command Line一行是否含有上述命令中出现的命令行参数（您应该可以看到诸如 `--quic-host-whitelist=https://103.124.106.174` 之类的字样）。只有在正确显示命令行参数之后才可直连。如果您已正确执行上述命令且没有报错，但命令行参数没有显示，请再次尝试强制终止应用并启动。**之前成功连接过的用户亦有可能会遇到此错误代码，我们正在与Google Chrome开发组积极协商以解决此问题。目前我们只能建议您更换网络环境、重启系统和/或稍后重试。**
+3. 错误代码ERR_QUIC_PROTOCOL_ERROR  
+   请确保hosts已更新至最新版。
+4. 错误代码ERR_QUIC_HANDSHAKE_FAILED  
+   请关闭一切全局代理设置（特别是HTTP/HTTPS代理服务器）。如果您必须设置全局HTTP/HTTPS代理才能上网，则本教程不适用于此网络环境。
