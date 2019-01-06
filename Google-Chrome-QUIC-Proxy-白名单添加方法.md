@@ -26,6 +26,7 @@ google-chrome --quic-host-whitelist="https://103.124.106.174" --origin-to-force-
 ```
 "C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --quic-host-whitelist="https://103.124.106.174" --origin-to-force-quic-on=103.124.106.174:443
 ```
+![](https://user-images.githubusercontent.com/12861134/50732203-d3646880-11b0-11e9-984f-c61c94c408a3.png)
 4. 单击“确定”保存设置。  
 5. 如果此时仍有打开的Google Chrome窗口或任何Google Chrome进程（包括后台进程），**请全部关闭（必要时请重启系统）**，然后使用此快捷方式启动Google Chrome。
 
