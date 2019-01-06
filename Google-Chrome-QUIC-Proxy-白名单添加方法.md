@@ -13,7 +13,7 @@ google-chrome --quic-host-whitelist="https://103.124.106.174" --origin-to-force-
 ## Windows
 1. 找到Google Chrome的快捷方式。如果没有，请找到Google Chrome的安装目录，右键chrome.exe并新建一个。
 2. 右键单击快捷方式，选择“属性”→“快捷方式”选项卡。  
-https://user-images.githubusercontent.com/12861134/50732186-9009fa00-11b0-11e9-9658-d46b4a9f12a5.png
+![](https://user-images.githubusercontent.com/12861134/50732186-9009fa00-11b0-11e9-9658-d46b4a9f12a5.png)
 3. 找到“目标”文本框，在原有内容的**后面**粘贴如下内容（注意**不是替换**以及**开头的空格**）：  
 ```
  --quic-host-whitelist="https://103.124.106.174" --origin-to-force-quic-on=103.124.106.174:443
