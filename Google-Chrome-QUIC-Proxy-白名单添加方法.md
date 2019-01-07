@@ -4,6 +4,11 @@
 - 请确保您的网络环境具有完整的UDP支持，并且您已关闭所有全局代理设置（特别是HTTP/HTTPS代理服务器）。**如果您必须设置全局HTTP/HTTPS代理才能上网（家庭宽带和移动网络一般无此情况；此处主要是指部分校园或单位的网络环境），则本教程不适用于此网络环境。**
 - 请用户自行修改Hosts中需要访问域名的IP地址为提供的地址。
 - 请确保您的Google Chrome为官方原装完整版，版本为55或更高，并已经访问过 `chrome://flags/#enable-quic` 将Experimental QUIC protocol设置为Enabled。**Chromium以及任何基于Chromium开发的其他浏览器，由于默认配置以及可能的功能删减问题，我们不提供任何支持（即便它们理论上也可访问）。为保证测试效果，请使用官方渠道下载安装的Google Chrome进行测试。**[点此下载最新版Google Chrome](https://www.google.cn/chrome/)
+- 如第一次无法成功使用,请在hosts中添加```103.124.106.174 www.google.com.hk```并将103.124.106.174替换为www.google.com.hk 并在命令行后添加 "https://www.google.com.hk"
+例如:
+```
+google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
+```
 
 ## TL;DR
 ```
