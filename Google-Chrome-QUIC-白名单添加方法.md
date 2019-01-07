@@ -17,7 +17,7 @@ www.google.com.hk
 
 ## TL;DR
 ```
-google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
+google-chrome --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
 ```
 
 ## Windows
@@ -26,7 +26,7 @@ google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-forc
 ![](https://user-images.githubusercontent.com/15853348/48111006-55581400-e28a-11e8-8e0f-4e4283f0cd4b.png)
 3. 找到“目标”文本框，在原有内容的**后面**粘贴如下内容（注意**不是替换**以及**开头的空格**）：  
 ```
- --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
+ --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
 ```  
 例如，原先的内容是  
 ```
@@ -34,7 +34,7 @@ google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-forc
 ```  
 则修改后的内容应为  
 ```
-"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
+"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
 ```
 ![](https://user-images.githubusercontent.com/15853348/48111101-d1eaf280-e28a-11e8-8665-1b878f96d5b9.png)
 
@@ -48,19 +48,19 @@ google-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-forc
   1. 使用支持ROOT权限访问的文件浏览器在 `/data/local/tmp/` 目录下创建一个名为 `chrome-command-line` 的文件。
   2. 粘贴如下内容并保存文件：  
 ```
-chrome --quic-host-whitelist="https://www.google.com.hk" --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
+chrome --origin-to-force-quic-on=www.google.com.hk:443 "https://www.google.com.hk"
 ```  
 - 未ROOT，但是有带终端的第三方recovery（例如TWRP）：  
   重启设备进入recovery并打开终端，确保 `/data` 分区已正确挂载，然后执行如下命令并重启：
 ```
-echo 'chrome --quic-host-whitelist=\"https://www.google.com.hk\" --origin-to-force-quic-on=www.google.com.hk:443 \"https://www.google.com.hk\"' > /data/local/tmp/chrome-command-line
+echo 'chrome --origin-to-force-quic-on=www.google.com.hk:443 \"https://www.google.com.hk\"' > /data/local/tmp/chrome-command-line
 ```
 - 未ROOT，也没有带终端的第三方recovery：
   1. 启用系统设置的“开发者选项”并启用其中的“USB 调试”。
   2. 在电脑上安装好ADB和相应的驱动。
   3. 将设备连接至电脑，并在设备上同意授权（如果有），然后打开命令行窗口或终端并执行如下命令：  
 ```
-adb shell "echo 'chrome --quic-host-whitelist=\"https://www.google.com.hk\" --origin-to-force-quic-on=www.google.com.hk:443 \"https://www.google.com.hk\"' > /data/local/tmp/chrome-command-line"
+adb shell "echo 'chrome --origin-to-force-quic-on=www.google.com.hk:443 \"https://www.google.com.hk\"' > /data/local/tmp/chrome-command-line"
 ```  
 3. **强制终止Google Chrome应用**，然后再次启动它。
 
