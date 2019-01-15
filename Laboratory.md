@@ -16,7 +16,7 @@ All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHu
 ### NOTE
 - All servers do not accept ICMP messages (a.k.a. the `ping` command). For latency tests please use `tcpping` or `hping3` instead.
 - All servers are compatible with [Outline](https://s3.amazonaws.com/outline-vpn/index.html) app by Google Jigsaw, just copy the access key (starting with `ss://`) under the QR code and you should be good to go. If you're using official shadowsocks clients, we still recommend the QR code instead, as access keys doesn't contain configurations to the obfuscation plugin.
-- This configuration enables the `simple-obfs` plugin by default, make sure it is installed on your system ([Windows](https://github.com/shadowsocks/simple-obfs/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.obfs_local)); otherwise please disable it (not recommended).  
+- These configurations are enables separately  `v2ray-plugin` and `kcptun` plugin, make sure it is installed on your system (v2ray-plugin:[Windows](https://github.com/shadowsocks/v2ray-plugin/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.v2ray) kcptun:[Windows](https://github.com/shadowsocks/kcptun/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.kcptun)), otherwise please disable it (not recommended).  
 - All servers are CN2 GT lines  
 ### Server 1
 ```
