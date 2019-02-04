@@ -1,17 +1,17 @@
 ![Google Hosts Logo](https://status.googlehosts.org/img/GhostBanner.png)
 
 # Wiki 主页
-简体中文 | [English](/home_en)  
+简体中文 | [English](https://github.com/googlehosts/wiki/home_en)  
 
 欢迎来到 Wiki 页面！   
 请使用右侧或底部的旁栏查阅本 Wiki 的目录。  
 这里的全部内容遵循 [**CC BY-NC-SA 4.0**](https://creativecommons.org/licenses/by-nc-sa/4.0/) 协议发表。如要转载，请注明此处文章的链接。
 
 ## 快速链接
-[publicssproxy]: /实验室#Shaodowsocks%20代理
-[publictgproxy]: /实验室#Telegram%20专用%20SOCKS5%2FMtprotoproxy%20代理
-[faq]: /常见问题
-[quic]: /Google-Chrome-QUIC-白名单添加方法
+[publicssproxy]: https://github.com/googlehosts/wiki/实验室#Shaodowsocks%20代理
+[publictgproxy]: https://github.com/googlehosts/wiki/实验室#Telegram%20专用%20SOCKS5%2FMtprotoproxy%20代理
+[faq]: https://github.com/googlehosts/wiki/常见问题
+[quic]: https://github.com/googlehosts/wiki/Google-Chrome-QUIC-白名单添加方法
 [status]: https://status.googlehosts.org/
 
 [GoogleHosts 公益 Shadowsocks 代理][publicssproxy]  
