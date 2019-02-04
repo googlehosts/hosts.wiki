@@ -13,8 +13,8 @@ NOTE: Contents was published under [**CC BY-NC-SA 4.0**](https://creativecommons
 Please consider using the sidebar on the right side or bottom of the page.
 If you still can't find the page you need, you probably need to search in [Google](https://google.com/). 
 
-[publicssproxy]: https://github.com/googlehosts/wiki/Laboratory#Shadowsocks%20Proxies
-[publictgproxy]: https://github.com/googlehosts/wiki/Laboratory#SOCKS5%20and%20MTProto%20Proxies%20for%20Telegram
+[publicssproxy]: https://github.com/googlehosts/wiki/Laboratory#Shadowsocks-Proxies
+[publictgproxy]: https://github.com/googlehosts/wiki/Laboratory#SOCKS5-and-MTProto-Proxies-for-Telegram
 [faq]: https://github.com/googlehosts/wiki/FAQ
 [quic]: https://github.com/googlehosts/wiki/Google-Chrome-QUIC-白名单添加方法
 [status]: https://status.googlehosts.org/

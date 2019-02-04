@@ -8,8 +8,8 @@
 这里的全部内容遵循 [**CC BY-NC-SA 4.0**](https://creativecommons.org/licenses/by-nc-sa/4.0/) 协议发表。如要转载，请注明此处文章的链接。
 
 ## 快速链接
-[publicssproxy]: https://github.com/googlehosts/wiki/实验室#Shaodowsocks%20代理
-[publictgproxy]: https://github.com/googlehosts/wiki/实验室#Telegram%20专用%20SOCKS5%2FMtprotoproxy%20代理
+[publicssproxy]: https://github.com/googlehosts/wiki/实验室#Shaodowsocks-代理
+[publictgproxy]: https://github.com/googlehosts/wiki/实验室#Telegram-专用-SOCKS5Mtprotoproxy-代理
 [faq]: https://github.com/googlehosts/wiki/常见问题
 [quic]: https://github.com/googlehosts/wiki/Google-Chrome-QUIC-白名单添加方法
 [status]: https://status.googlehosts.org/
