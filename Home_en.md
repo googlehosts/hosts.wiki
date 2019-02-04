@@ -22,7 +22,7 @@ If you still can't find the page you need, you probably need to search in [Googl
 For Iran users who wants to use Telegram via our proxies, please [click here][publictgproxy].
 
 [GoogleHosts Public Shadowsocks Proxy Servers][publicssproxy]  
-[GoogleHosts Public Telegram Proxy Servers][publicssproxy] ( [Status][status] )  
+[GoogleHosts Public Telegram Proxy Servers][publictgproxy] ( [Status][status] )  
 [Google Chrome QUIC How-Tos ( 中文 )][quic]  
 [FAQ][faq]  
 
