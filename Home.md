@@ -1,4 +1,4 @@
-![Google Hosts Logo](https://status.googlehosts.org/img/GhostBanner.png)
+![Google Hosts Logo](https://user-images.githubusercontent.com/12861134/53596787-8bbff300-3bdb-11e9-8d77-90c5a39b510b.png)
 
 # Wiki 主页
 简体中文 | [English](https://github.com/googlehosts/hosts/wiki/Home_en)  
