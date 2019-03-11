@@ -1,5 +1,5 @@
 # NOTICE
-All services provided on this page are for experimental purposes only. We provide them **WITHOUT ANY WARRANTY**, **ESPECIALLY WARRANTY OF CONNECTION SPEED OR AVAILABILITY**. Commercial use of any kind is also prohibited. Your usage must obey the law of United States and People's Republic of China. **BY USING OUR SERVICE YOU ACKNOWLEDGE AND AGREE TO FOLLOW THIS CLAUSE**.
+All services provided on this page are for experimental purposes only. We provide them **WITHOUT ANY WARRANTY**, **ESPECIALLY WARRANTY OF CONNECTION SPEED OR AVAILABILITY**. Commercial use of any kind is also prohibited. Please credit us properly when sharing. Your usage must obey the law of United States and People's Republic of China. **BY USING OUR SERVICE YOU ACKNOWLEDGE AND AGREE TO FOLLOW THIS CLAUSE**.
 
 All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)). Proper feedback is welcomed, but please keep in mind that we might be unable to respond or process them in time.
 
@@ -12,61 +12,55 @@ All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHu
 > Main server：140.143.226.193  
   Backup server：120.132.13.50
 
-## [Shadowsocks](https://shadowsocks.org) Proxies
-### NOTE
-- All servers do not accept ICMP messages (a.k.a. the `ping` command). For latency tests please use `tcpping` or `hping3` instead.
-- All servers are compatible with [Outline](https://s3.amazonaws.com/outline-vpn/index.html) app by Google Jigsaw, just copy the access key (starting with `ss://`) under the QR code and you should be good to go. If you're using official shadowsocks clients, we still recommend the QR code instead, as access keys doesn't contain configurations to the obfuscation plugin.
-- These configurations are enables separately  `v2ray-plugin` and `kcptun` plugin, make sure it is installed on your system (v2ray-plugin:[Windows](https://github.com/shadowsocks/v2ray-plugin/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.v2ray) kcptun:[Windows](https://github.com/shadowsocks/kcptun/releases)/[Android](https://play.google.com/store/apps/details?id=com.github.shadowsocks.plugin.kcptun)), otherwise please disable it (not recommended).  
-- All servers are CN2 GT lines  
-### Server List 
-#### TLS Obfuscation
-| Servers | JSON Data | Shadowsocks Links |
-|  :-:  |    ---   |       :-:       |
-| SS-1 | <pre>{<br/>    "server":"ss-1.googlehosts.org",<br/>    "server_port":2333,<br/>    "password":"googlehosts",<br/>    "method":"chacha20-ietf-poly1305",<br/>    "plugin": "obfs-local",<br/>    "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"<br/>}</pre> | Shadowsocks: [Click for QR Code](https://user-images.githubusercontent.com/12861134/41191763-a833c28a-6c26-11e8-95de-16d9bcea6d8d.png) <br/>`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-1.googlehosts.org:2333?plugin=obfs-local%3Bobfs%3Dtls%3Bobfs-host%3Dusa.baidu.com#GH%20SERVER%201%20TLS` <br/> |
-| SS-2 | <pre>{<br/>    "server":"ss-2.googlehosts.org",<br/>    "server_port":2333,<br/>    "password":"googlehosts",<br/>    "method":"chacha20-ietf-poly1305",<br/>    "plugin": "obfs-local",<br/>    "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"<br/>}</pre> | Shadowsocks: [Click for QR Code](https://user-images.githubusercontent.com/12861134/41191954-8c8965c8-6c29-11e8-884d-cd31ad49fe58.png) <br/>`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2333?plugin=obfs-local%3Bobfs%3Dtls%3Bobfs-host%3Dusa.baidu.com#GH%20SERVER%202%20TLS` <br/> |
-| SS-3 | <pre>{<br/>    "server":"ss-3.googlehosts.org",<br/>    "server_port":2333,<br/>    "password":"googlehosts",<br/>    "method":"chacha20-ietf-poly1305",<br/>    "plugin": "obfs-local",<br/>    "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"<br/>}</pre> | Shadowsocks: [Click for QR Code](https://user-images.githubusercontent.com/12861134/50223864-4b701780-03d7-11e9-92a0-7d86888d1db7.jpg) <br/>`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2333?plugin=obfs-local%3Bobfs%3Dtls%3Bobfs-host%3Dusa.baidu.com#GH%20SERVER%203%20TLS` <br/> |
-| SS-4 | <pre>{<br/>    "server":"ss-4.googlehosts.org",<br/>    "server_port":2333,<br/>    "password":"googlehosts",<br/>    "method":"chacha20-ietf-poly1305",<br/>    "plugin": "obfs-local",<br/>    "plugin_opts": "obfs=tls;obfs-host=usa.baidu.com"<br/>}</pre> | Shadowsocks: [Click for QR Code](https://user-images.githubusercontent.com/12861134/50221687-f204ea00-03d0-11e9-87e0-90791a883627.jpg) <br/>`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-4.googlehosts.org:2333?plugin=obfs-local%3Bobfs%3Dtls%3Bobfs-host%3Dusa.baidu.com#GH%20SERVER%204%20TLS` <br/> |
+## Shadowsocks
+- Please install Shadowsocks client before using ([Windows](https://github.com/shadowsocks/shadowsocks-windows/releases/latest)/[Android](https://github.com/shadowsocks/shadowsocks-android/releases/latest)/[Linux Qt5](https://github.com/shadowsocks/shadowsocks-qt5/releases/latest)). **We do NOT support Outline by Google Jigsaw.**
+- Please download v2ray-plugin ([Android](https://github.com/shadowsocks/v2ray-plugin-android/releases/latest)/[other platforms](https://github.com/shadowsocks/v2ray-plugin/releases/latest)) if you want to use configurations below that begins with "V2RAY". For iOS users, please consider Shadowrocket TestFlight version, **as we do NOT support Vmess clients**; For other platforms, please extract the file from the archive and rename the executable file to `v2ray-plugin` (don't forget `.exe` if you are on Windows), then place the file under the same folder with `Shadowsocks.exe` (if you are using Windows) or anywhere in `$PATH` (if you are on other platforms). Android clients might display as "Unknown plugin", which is okay (or you can choose "v2ray" manually if you want to).
+- Please download kcptun plugin ([Android](https://github.com/shadowsocks/kcptun-android/releases/latest)/[other platforms](https://github.com/shadowsocks/kcptun/releases/latest)) if you want to use the "KCPTUN" configuration. For other platforms, please extract the files from the archive and rename the executable file that begins with `client` to `kcptun` (don't forget `.exe` if you are on Windows), then place the file under the same folder with `Shadowsocks.exe` (if you are using Windows) or anywhere in `$PATH` (if you are on other platforms).
+- You can also use the "PLAIN" configuration (no plugin required), so you don't have to download anything besides Shadowsocks client itself. Don't use an old version of the client, though - it might not support the encryption method we are using.
+- Finally, import the configuration below and you should be good to go! Most clients support importing from clipboard or scanning a QR code, the latter of which is available by simply clicking links that begin with `ss://` below. But, if you do have to configure manually:  
+**Required for all configurations:** server address is one of the H3 headers below (`ss-*.googlehosts.org`), password `googlehosts`, encryption method `chacha20-ietf-poly1305`;  
+**V2RAY-HTTP:** port `2333`, plugin `v2ray-plugin`, plugin options `host=ss-*.googlehosts.org` (replace `*` with the same digit in the server address);   
+**V2RAY-HTTPS:** port `2334`, plugin `v2ray-plugin`, plugin options `tls;host=ss-*.googlehosts.org` (replace `*` with the same digit in the server address);  
+**V2RAY-QUIC:** port `2335`, plugin `v2ray-plugin`, plugin options `mode=quic;host=ss-*.googlehosts.org` (replace `*` with the same digit in the server address);  
+**KCPTUN:** port `2336`, plugin `kcptun`, plugin options `crypt=salsa20;mode=normal;mtu=1200;parityshard=0;dscp=46;nocomp`;  
+**PLAIN:** port `2337`, leave "plugin" and "plugin options" empty.
 
-#### HTTP Obfuscation
-| Servers | JSON Data | Shadowsocks Links |
-|  :-:  |    ---   |       :-:        |
-| SS-1 | <pre>{<br/>    "server":"ss-1.googlehosts.org",<br/>    "server_port":2334,<br/>    "password":"googlehosts",<br/>    "method":"chacha20-ietf-poly1305",<br/>    "plugin": "obfs-local",<br/>    "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"<br/>}</pre> | Shadowsocks: [Click for QR Code](https://user-images.githubusercontent.com/12861134/41191763-a833c28a-6c26-11e8-95de-16d9bcea6d8d.png) <br/>`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-1.googlehosts.org:2334?plugin=obfs-local%3Bobfs%3Dhttp%3Bobfs-host%3Dusa.baidu.com#GH%20SERVER%201%20HTTP` <br/> |
-| SS-2 | <pre>{<br/>    "server":"ss-2.googlehosts.org",<br/>    "server_port":2334,<br/>    "password":"googlehosts",<br/>    "method":"chacha20-ietf-poly1305",<br/>    "plugin": "obfs-local",<br/>    "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"<br/>}</pre> | Shadowsocks: [Click for QR Code](https://user-images.githubusercontent.com/12861134/41191954-8c8965c8-6c29-11e8-884d-cd31ad49fe58.png) <br/>`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2334?plugin=obfs-local%3Bobfs%3Dhttp%3Bobfs-host%3Dusa.baidu.com#GH%20SERVER%202%20HTTP` <br/> |
-| SS-3 | <pre>{<br/>    "server":"ss-3.googlehosts.org",<br/>    "server_port":2334,<br/>    "password":"googlehosts",<br/>    "method":"chacha20-ietf-poly1305",<br/>    "plugin": "obfs-local",<br/>    "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"<br/>}</pre> | Shadowsocks: [Click for QR Code](https://user-images.githubusercontent.com/12861134/50223864-4b701780-03d7-11e9-92a0-7d86888d1db7.jpg) <br/>`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2334?plugin=obfs-local%3Bobfs%3Dhttp%3Bobfs-host%3Dusa.baidu.com#GH%20SERVER%203%20HTTP` <br/> |
-| SS-4 | <pre>{<br/>    "server":"ss-4.googlehosts.org",<br/>    "server_port":2334,<br/>    "password":"googlehosts",<br/>    "method":"chacha20-ietf-poly1305",<br/>    "plugin": "obfs-local",<br/>    "plugin_opts": "obfs=http;obfs-host=usa.baidu.com"<br/>}</pre> | Shadowsocks: [Click for QR Code](https://user-images.githubusercontent.com/12861134/50221687-f204ea00-03d0-11e9-87e0-90791a883627.jpg) <br/>`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-4.googlehosts.org:2334?plugin=obfs-local%3Bobfs%3Dhttp%3Bobfs-host%3Dusa.baidu.com#GH%20SERVER%204%20HTTP` <br/> |
+### ss-1.googlehosts.org
+V2RAY-HTTP: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-1.googlehosts.org:2333/?plugin=v2ray-plugin%3Bhost%3Dss-1.googlehosts.org#ss-1.googlehosts.org-v2ray-http`](ss-1.googlehosts.org-v2ray-http.jpg)  
+V2RAY-HTTPS: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-1.googlehosts.org:2334/?plugin=v2ray-plugin%3Btls%3Bhost%3Dss-1.googlehosts.org#ss-1.googlehosts.org-v2ray-https`](ss-1.googlehosts.org-v2ray-https.jpg)  
+V2RAY-QUIC: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-1.googlehosts.org:2335/?plugin=v2ray-plugin%3Bmode%3Dquic%3Bhost%3Dss-1.googlehosts.org#ss-1.googlehosts.org-v2ray-quic`](ss-1.googlehosts.org-v2ray-quic.jpg)  
+KCPTUN: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-1.googlehosts.org:2336/?plugin=kcptun%3Bcrypt%3Dsalsa20%3Bmode%3Dnormal%3Bmtu%3D1200%3Bparityshard%3D0%3Bdscp%3D46%3Bnocomp#ss-1.googlehosts.org-kcptun`](ss-1.googlehosts.org-kcptun.jpg)  
+PLAIN: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-1.googlehosts.org:2337#ss-1.googlehosts.org-plain`](ss-1.googlehosts.org-plain.jpg)  
+### ss-2.googlehosts.org
+V2RAY-HTTP: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2333/?plugin=v2ray-plugin%3Bhost%3Dss-2.googlehosts.org#ss-2.googlehosts.org-v2ray-http`](ss-2.googlehosts.org-v2ray-http.jpg)  
+V2RAY-HTTPS: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2334/?plugin=v2ray-plugin%3Btls%3Bhost%3Dss-2.googlehosts.org#ss-2.googlehosts.org-v2ray-https`](ss-2.googlehosts.org-v2ray-https.jpg)  
+V2RAY-QUIC: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2335/?plugin=v2ray-plugin%3Bmode%3Dquic%3Bhost%3Dss-2.googlehosts.org#ss-2.googlehosts.org-v2ray-quic`](ss-2.googlehosts.org-v2ray-quic.jpg)  
+KCPTUN: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2336/?plugin=kcptun%3Bcrypt%3Dsalsa20%3Bmode%3Dnormal%3Bmtu%3D1200%3Bparityshard%3D0%3Bdscp%3D46%3Bnocomp#ss-2.googlehosts.org-kcptun`](ss-2.googlehosts.org-kcptun.jpg)  
+PLAIN: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2337#ss-2.googlehosts.org-plain`](ss-2.googlehosts.org-plain.jpg)  
+### ss-3.googlehosts.org
+V2RAY-HTTP: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2333/?plugin=v2ray-plugin%3Bhost%3Dss-3.googlehosts.org#ss-3.googlehosts.org-v2ray-http`](ss-3.googlehosts.org-v2ray-http.jpg)  
+V2RAY-HTTPS: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2334/?plugin=v2ray-plugin%3Btls%3Bhost%3Dss-3.googlehosts.org#ss-3.googlehosts.org-v2ray-https`](ss-3.googlehosts.org-v2ray-https.jpg)  
+V2RAY-QUIC: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2335/?plugin=v2ray-plugin%3Bmode%3Dquic%3Bhost%3Dss-3.googlehosts.org#ss-3.googlehosts.org-v2ray-quic`](ss-3.googlehosts.org-v2ray-quic.jpg)  
+KCPTUN: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2336/?plugin=kcptun%3Bcrypt%3Dsalsa20%3Bmode%3Dnormal%3Bmtu%3D1200%3Bparityshard%3D0%3Bdscp%3D46%3Bnocomp#ss-3.googlehosts.org-kcptun`](ss-3.googlehosts.org-kcptun.jpg)  
+PLAIN: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2337#ss-3.googlehosts.org-plain`](ss-3.googlehosts.org-plain.jpg)  
+### ss-4.googlehosts.org
+V2RAY-HTTP: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-4.googlehosts.org:2333/?plugin=v2ray-plugin%3Bhost%3Dss-4.googlehosts.org#ss-4.googlehosts.org-v2ray-http`](ss-4.googlehosts.org-v2ray-http.jpg)  
+V2RAY-HTTPS: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-4.googlehosts.org:2334/?plugin=v2ray-plugin%3Btls%3Bhost%3Dss-4.googlehosts.org#ss-4.googlehosts.org-v2ray-https`](ss-4.googlehosts.org-v2ray-https.jpg)  
+V2RAY-QUIC: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-4.googlehosts.org:2335/?plugin=v2ray-plugin%3Bmode%3Dquic%3Bhost%3Dss-4.googlehosts.org#ss-4.googlehosts.org-v2ray-quic`](ss-4.googlehosts.org-v2ray-quic.jpg)  
+KCPTUN: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-4.googlehosts.org:2336/?plugin=kcptun%3Bcrypt%3Dsalsa20%3Bmode%3Dnormal%3Bmtu%3D1200%3Bparityshard%3D0%3Bdscp%3D46%3Bnocomp#ss-4.googlehosts.org-kcptun`](ss-4.googlehosts.org-kcptun.jpg)  
+PLAIN: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-4.googlehosts.org:2337#ss-4.googlehosts.org-plain`](ss-4.googlehosts.org-plain.jpg)  
+## Telegram MTProto
+- **We've dropped support for SOCKS5 proxies on March 4, 2019** due to continuous blockage by GFW.
+- Visit [status.googlehosts.org](https://status.googlehosts.org) for server online status. **You might be unable to view the page if your browser doesn't support TLS 1.3.**
+- Server #6 and #7 are for users in mainland China (please note that **these two servers might use our relay servers located in mainland China**), while server #8 and #9 are for users in Iran.  
+- Clicking the link below should bring up Telegram client and import the proxy automatically; you can also copy the link to any chat and click it there. But, if you do have to configure manually: proxy type "MTProto", hostname is one of the lines below (`tg-*.googlehosts.org`), port `2335`, secret `11420F158FF9E8453BD7D082E2CDCEEA`.
 
-
-## SOCKS5 and MTProto Proxies for Telegram
-[socks5-1]: https://t.me/socks?server=tg-1.googlehosts.org&port=2334&user=googlehosts&pass=socks5
-[socks5-2]: https://t.me/socks?server=tg-2.googlehosts.org&port=2334&user=googlehosts&pass=socks5
-[socks5-3]: https://t.me/socks?server=tg-3.googlehosts.org&port=2334&user=googlehosts&pass=socks5
-[socks5-4]: https://t.me/socks?server=tg-4.googlehosts.org&port=2334&user=googlehosts&pass=socks5
-[socks5-5]: https://t.me/socks?server=tg-5.googlehosts.org&port=2334&user=googlehosts&pass=socks5
-[socks5-6]: https://t.me/socks?server=tg-6.googlehosts.org&port=2334&user=googlehosts&pass=socks5
-[socks5-7]: https://t.me/socks?server=tg-7.googlehosts.org&port=2334&user=googlehosts&pass=socks5
-[socks5-8]: https://t.me/socks?server=tg-8.googlehosts.org&port=2334&user=googlehosts&pass=socks5
-[socks5-9]: https://t.me/socks?server=tg-9.googlehosts.org&port=2334&user=googlehosts&pass=socks5
-[mtp-1]: https://t.me/proxy?server=tg-1.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
-[mtp-2]: https://t.me/proxy?server=tg-2.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
-[mtp-3]: https://t.me/proxy?server=tg-3.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
-[mtp-4]: https://t.me/proxy?server=tg-4.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
-[mtp-5]: https://t.me/proxy?server=tg-5.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
-[mtp-6]: https://t.me/proxy?server=tg-6.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
-[mtp-7]: https://t.me/proxy?server=tg-7.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
-[mtp-8]: https://t.me/proxy?server=tg-8.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
-[mtp-9]: https://t.me/proxy?server=tg-9.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA
-
-**NOTE**: These proxies are only designed for Telegram and are NOT for any other uses (server-side restrictions applied).  
-
-### Server List
-| Servers | SOCKS5 | MTProto |
-|   :-:   |   :--  |   :--   |
-|  TG-1 | [![](https://img.shields.io/badge/Add-TG--1_Socks5-brightgreen.svg)][socks5-1]<br/>Address: `tg-1.googlehosts.org`<br/>Port: `2334`<br/>Username: `googlehosts`<br/>Password: `socks5` | [![](https://img.shields.io/badge/Add-TG--1_MTProto-brightgreen.svg)][mtp-1]<br/>Address:  `tg-1.googlehosts.org`<br/>Port: `2335`<br/>Secret: `11420F158FF9E8453BD7D082E2CDCEEA` |
-|  TG-2 | [![](https://img.shields.io/badge/Add-TG--2_Socks5-brightgreen.svg)][socks5-2]<br/>Address: `tg-2.googlehosts.org`<br/>Port: `2334`<br/>Username: `googlehosts`<br/>Password: `socks5` | [![](https://img.shields.io/badge/Add-TG--2_MTProto-brightgreen.svg)][mtp-2]<br/>Address:  `tg-2.googlehosts.org`<br/>Port: `2335`<br/>Secret: `11420F158FF9E8453BD7D082E2CDCEEA` |
-|  TG-3 | [![](https://img.shields.io/badge/Add-TG--3_Socks5-brightgreen.svg)][socks5-3]<br/>Address: `tg-3.googlehosts.org`<br/>Port: `2334`<br/>Username: `googlehosts`<br/>Password: `socks5` | [![](https://img.shields.io/badge/Add-TG--3_MTProto-brightgreen.svg)][mtp-3]<br/>Address:  `tg-3.googlehosts.org`<br/>Port: `2335`<br/>Secret: `11420F158FF9E8453BD7D082E2CDCEEA` |
-|  TG-4 | [![](https://img.shields.io/badge/Add-TG--4_Socks5-brightgreen.svg)][socks5-4]<br/>Address: `tg-4.googlehosts.org`<br/>Port: `2334`<br/>Username: `googlehosts`<br/>Password: `socks5` | [![](https://img.shields.io/badge/Add-TG--4_MTProto-brightgreen.svg)][mtp-4]<br/>Address:  `tg-4.googlehosts.org`<br/>Port: `2335`<br/>Secret: `11420F158FF9E8453BD7D082E2CDCEEA` |
-|  TG-5 | [![](https://img.shields.io/badge/Add-TG--5_Socks5-brightgreen.svg)][socks5-5]<br/>Address: `tg-5.googlehosts.org`<br/>Port: `2334`<br/>Username: `googlehosts`<br/>Password: `socks5` | [![](https://img.shields.io/badge/Add-TG--5_MTProto-brightgreen.svg)][mtp-5]<br/>Address:  `tg-5.googlehosts.org`<br/>Port: `2335`<br/>Secret: `11420F158FF9E8453BD7D082E2CDCEEA` |
-|  TG-6<br/>**Optimized for Chinese users** | [![](https://img.shields.io/badge/Add-TG--6_Socks5-brightgreen.svg)][socks5-6]<br/>Address: `tg-6.googlehosts.org`<br/>Port: `2334`<br/>Username: `googlehosts`<br/>Password: `socks5` | [![](https://img.shields.io/badge/Add-TG--6_MTProto-brightgreen.svg)][mtp-6]<br/>Address:  `tg-6.googlehosts.org`<br/>Port: `2335`<br/>Secret: `11420F158FF9E8453BD7D082E2CDCEEA` |
-|  TG-7<br/>**Optimized for Chinese users** | [![](https://img.shields.io/badge/Add-TG--7_Socks5-brightgreen.svg)][socks5-7]<br/>Address: `tg-7.googlehosts.org`<br/>Port: `2334`<br/>Username: `googlehosts`<br/>Password: `socks5` | [![](https://img.shields.io/badge/Add-TG--7_MTProto-brightgreen.svg)][mtp-7]<br/>Address:  `tg-7.googlehosts.org`<br/>Port: `2335`<br/>Secret: `11420F158FF9E8453BD7D082E2CDCEEA` |
-|  TG-8<br/>**Optimized for Iran users** | [![](https://img.shields.io/badge/Add-TG--8_Socks5-brightgreen.svg)][socks5-8]<br/>Address: `tg-8.googlehosts.org`<br/>Port: `2334`<br/>Username: `googlehosts`<br/>Password: `socks5` | [![](https://img.shields.io/badge/Add-TG--8_MTProto-brightgreen.svg)][mtp-8]<br/>Address:  `tg-8.googlehosts.org`<br/>Port: `2335`<br/>Secret: `11420F158FF9E8453BD7D082E2CDCEEA` |
-|  TG-9<br/>**Optimized for Iran users** | [![](https://img.shields.io/badge/Add-TG--9_Socks5-brightgreen.svg)][socks5-9]<br/>Address: `tg-9.googlehosts.org`<br/>Port: `2334`<br/>Username: `googlehosts`<br/>Password: `socks5` | [![](https://img.shields.io/badge/Add-TG--9_MTProto-brightgreen.svg)][mtp-9]<br/>Address:  `tg-9.googlehosts.org`<br/>Port: `2335`<br/>Secret: `11420F158FF9E8453BD7D082E2CDCEEA` |
+[tg-1.googlehosts.org](https://t.me/proxy?server=tg-1.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
+[tg-2.googlehosts.org](https://t.me/proxy?server=tg-2.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
+[tg-3.googlehosts.org](https://t.me/proxy?server=tg-3.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
+[tg-4.googlehosts.org](https://t.me/proxy?server=tg-4.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
+[tg-5.googlehosts.org](https://t.me/proxy?server=tg-5.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
+[tg-6.googlehosts.org](https://t.me/proxy?server=tg-6.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
+[tg-7.googlehosts.org](https://t.me/proxy?server=tg-7.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
+[tg-8.googlehosts.org](https://t.me/proxy?server=tg-8.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
+[tg-9.googlehosts.org](https://t.me/proxy?server=tg-9.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
