@@ -1,3 +1,8 @@
+# 此方法目前暂不可用
+2019年3月起，GFW加重了对UDP 443端口的干扰，从而使通过QUIC协议直连的难度加大。目前我们仍然在商讨对策。  
+您可以自行决定是否继续参与本测试。
+
+# 正文
 - 截止到2018年11月19日，本教程仅适用于以下Google相关域名：
 <!-- ```
 www.google.com
@@ -70,6 +75,6 @@ adb shell "echo 'chrome --origin-to-force-quic-on=www.google.com.hk:443 \"https:
 2. 错误代码ERR_CONNECTION_RESET  
    访问 `chrome://version` 并检查Command Line一行是否含有上述命令中出现的命令行参数（您应该可以看到诸如 `--origin-to-force-quic-on=www.google.com.hk:443 ` 之类的字样）。只有在正确显示命令行参数之后才可直连。如果您已正确执行上述命令且没有报错，但命令行参数没有显示，请再次尝试强制终止应用并启动。**之前成功连接过的用户亦有可能会遇到此错误代码，我们正在与Google Chrome开发组积极协商以解决此问题。目前我们只能建议您更换网络环境、重启系统和/或稍后重试。**
 3. 错误代码ERR_QUIC_PROTOCOL_ERROR  
-   请确保hosts已更新至最新版。
+   2019年3月起，GFW加重了对UDP 443端口的干扰，从而使通过QUIC协议直连的难度加大。目前我们仍然在商讨对策。
 4. 错误代码ERR_QUIC_HANDSHAKE_FAILED  
    请关闭一切全局代理设置（特别是HTTP/HTTPS代理服务器）。如果您必须设置全局HTTP/HTTPS代理才能上网，则本教程不适用于此网络环境。
