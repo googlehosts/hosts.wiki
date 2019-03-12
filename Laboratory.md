@@ -1,7 +1,7 @@
 # NOTICE
 All services provided on this page are for experimental purposes only. We provide them **WITHOUT ANY WARRANTY**, **ESPECIALLY WARRANTY OF CONNECTION SPEED OR AVAILABILITY**. Commercial use of any kind is also prohibited. Please credit us properly when sharing. Your usage must obey the law of United States and People's Republic of China. **BY USING OUR SERVICE YOU ACKNOWLEDGE AND AGREE TO FOLLOW THIS CLAUSE**.
 
-All services are maintained by @lrinQVQ ([Telegram](https://t.me/lrinQVQ)/[GitHub](https://github.com/lrinQVQ)). Proper feedback is welcomed, but please keep in mind that we might be unable to respond or process them in time.
+For inquiries, please [open a new issue](https://github.com/googlehosts/hosts/issues/new). Proper feedback is welcomed, but please keep in mind that we might be unable to respond or process them in time.
 
 ## Anti-pollution DNS
 ### NOTE
