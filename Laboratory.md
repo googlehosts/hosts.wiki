@@ -52,7 +52,7 @@ PLAIN: [`ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-4.googlehosts.or
 ## Telegram MTProto
 - **We've dropped support for SOCKS5 proxies on March 4, 2019** due to continuous blockage by GFW.
 - Visit [status.googlehosts.org](https://status.googlehosts.org) for server online status. **You might be unable to view the page if your browser doesn't support TLS 1.3.**
-- Server #6 and #7 are for users in mainland China (please note that **these two servers might use our relay servers located in mainland China**), while server #8 and #9 are for users in Iran.  
+- Server #6 and #7 are optimized for users in mainland China (please note that **these two servers might use our relay servers located in mainland China**), while server #8 and #9 are optimized for users in Iran.  
 - Clicking the link below should bring up Telegram client and import the proxy automatically; you can also copy the link to any chat and click it there. But, if you do have to configure manually: proxy type "MTProto", hostname is one of the lines below (`tg-*.googlehosts.org`), port `2335`, secret `11420F158FF9E8453BD7D082E2CDCEEA`.
 
 [tg-1.googlehosts.org](https://t.me/proxy?server=tg-1.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
