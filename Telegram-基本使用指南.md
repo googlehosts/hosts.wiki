@@ -1,4 +1,4 @@
-[telegram-badge]: https://img.shields.io/badge/Google%20Hosts-Telegram-brightgreen.svg?style=flat-square
+[telegram-badge]: https://img.shields.io/badge/GoogleHosts-Telegram-brightgreen.svg?style=flat-square
 [telegram-group-link]: https://t.me/googlehosts
 
 ## 安装
@@ -14,7 +14,7 @@
 ### Android版
 1. 启动Telegram，然后点击“START MESSAGING”跳过欢迎界面。
 2. Telegram此时会请求电话和短信权限以便自动完成手机号码验证。点击“允许”即可。
-3. [点击实验室页面中任意一个“点此自动设置”链接](https://github.com/googlehosts/hosts/wiki/%E5%AE%9E%E9%AA%8C%E5%AE%A4#telegram%E4%B8%93%E7%94%A8socks5%E4%BB%A3%E7%90%86)，并点击“ENABLE”确认启用代理。
+3. [点击实验室页面中任意一个服务器链接](https://github.com/googlehosts/hosts/wiki/%E5%AE%9E%E9%AA%8C%E5%AE%A4#telegram-mtproto)，并点击“ENABLE”确认启用代理。
 4. 开关一次飞行模式。  
    当上方显示“Your phone”时，即代表您已成功连接。
 5. 输入您的手机号码，然后点击“✔️”继续。  
@@ -27,13 +27,13 @@
    **除非必要，否则请不要填写真实姓名。** 第二栏的“Last name”是可选项。  
    此步完成后，您就已经完成了Telegram的注册。
 ### 桌面版
-流程与Android版大致相同。设置SOCKS5代理的方法是：在第 1 步之后，点击右上角的“SETTINGS”，再点击“Advanced Settings”下“Connection type”右侧的链接，选中“TCP with custom socks5-proxy”选项，[然后按实验室页面提供的信息对应输入即可](https://github.com/googlehosts/hosts/wiki/%E5%AE%9E%E9%AA%8C%E5%AE%A4#telegram%E4%B8%93%E7%94%A8socks5%E4%BB%A3%E7%90%86)。
+流程与Android版大致相同。设置MTProto代理的方法是：在第1步之后，点击右上角的“SETTINGS”，再点击“Advanced”，找到“Network and proxy”下“Connection type”并点击，接着点击“ADD PROXY”，选中“MTPROTO”选项，然后按[实验室页面](https://github.com/googlehosts/hosts/wiki/%E5%AE%9E%E9%AA%8C%E5%AE%A4#telegram-mtproto)提供的信息对应输入，并点击“SAVE”保存设置即可。
 
 ## 其他
 - 本项目的官方Telegram群组  
   点击[![telegram-badge]][telegram-group-link]加入本项目官方群组。  
   您也可以在[本项目的README](https://github.com/googlehosts/hosts/blob/master/README.md)处找到链接。
-- 切换界面语言至简体中文
-   1. [点击这里](https://t.me/zh_CN)进入“Telegram-zh_CN 简体中文语言包”频道。
-   2. 往上翻历史消息，找到最近一次发布的本地化文件，按提示操作即可。
-
+- 切换界面语言至简体中文  
+  截止到本页最后更新时，Telegram官方尚未正式支持简体中文，但您可以加入界面语言测试。  
+  点击 https://t.me/setlanguage/zh-hans-beta 并使用Telegram打开此链接，然后按提示操作即可。  
+  如果这个链接没有起作用，请确保您的客户端是官方最新版本。
