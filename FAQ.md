@@ -1,3 +1,10 @@
+# This page is currently unmaintained
+**Some information might be outdated. Feel free to open an issue if you have any questions.**
+
+
+***
+
+
 Thanks for contributing to this project!  
 **NOTE: This FAQ is mostly aimed at users in mainland China; some cases described below may not apply to other countries/regions.**
 
