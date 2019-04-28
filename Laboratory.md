@@ -9,8 +9,7 @@ For inquiries, please [open a new issue](https://github.com/googlehosts/hosts/is
 - All results are authoritative, this means we do NOT provide proxy services with our DNS. 
 - We use 119.29.29.29 (for sites in mainland China) and 8.8.8.8 (for rest of them) as our sources. We also support EDNS and DNSSEC.
 
-> Main server：140.143.226.193  
-  Backup server：120.132.13.50
+> Main server: 140.143.226.193  
 
 ## Shadowsocks
 - Please install Shadowsocks client before using ([Windows](https://github.com/shadowsocks/shadowsocks-windows/releases/latest)/[Android](https://github.com/shadowsocks/shadowsocks-android/releases/latest)/[Linux Qt5](https://github.com/shadowsocks/shadowsocks-qt5/releases/latest)). **We do NOT support Outline by Google Jigsaw.**
