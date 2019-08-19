@@ -24,6 +24,7 @@ For inquiries, please [open a new issue](https://github.com/googlehosts/hosts/is
 **KCPTUN:** port `2336`, plugin `kcptun`, plugin options `crypt=salsa20;mode=normal;mtu=1200;parityshard=0;dscp=46;nocomp`;  
 **PLAIN:** port `2337`, leave "plugin" and "plugin options" empty.
 
+<!--
 <details>
 <summary><b>ss-1.googlehosts.org</b></summary>
 V2RAY-HTTP: <a href="ss-1.googlehosts.org-v2ray-http.jpg"><code>ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-1.googlehosts.org:2333/?plugin=v2ray-plugin%3Bhost%3Dss-1.googlehosts.org#ss-1.googlehosts.org-v2ray-http</code></a><br>
@@ -40,6 +41,7 @@ V2RAY-QUIC: <a href="ss-2.googlehosts.org-v2ray-quic.jpg"><code>ss://Y2hhY2hhMjA
 KCPTUN: <a href="ss-2.googlehosts.org-kcptun.jpg"><code>ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2336/?plugin=kcptun%3Bcrypt%3Dsalsa20%3Bmode%3Dnormal%3Bmtu%3D1200%3Bparityshard%3D0%3Bdscp%3D46%3Bnocomp#ss-2.googlehosts.org-kcptun</code></a><br>
 PLAIN: <a href="ss-2.googlehosts.org-plain.jpg"><code>ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-2.googlehosts.org:2337#ss-2.googlehosts.org-plain</code></a><br>
 </details>
+-->
 <details>
 <summary><b>ss-3.googlehosts.org</b></summary>
 V2RAY-HTTP: <a href="ss-3.googlehosts.org-v2ray-http.jpg"><code>ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2333/?plugin=v2ray-plugin%3Bhost%3Dss-3.googlehosts.org#ss-3.googlehosts.org-v2ray-http</code></a><br>
@@ -48,6 +50,7 @@ V2RAY-QUIC: <a href="ss-3.googlehosts.org-v2ray-quic.jpg"><code>ss://Y2hhY2hhMjA
 KCPTUN: <a href="ss-3.googlehosts.org-kcptun.jpg"><code>ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2336/?plugin=kcptun%3Bcrypt%3Dsalsa20%3Bmode%3Dnormal%3Bmtu%3D1200%3Bparityshard%3D0%3Bdscp%3D46%3Bnocomp#ss-3.googlehosts.org-kcptun</code></a><br>
 PLAIN: <a href="ss-3.googlehosts.org-plain.jpg"><code>ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-3.googlehosts.org:2337#ss-3.googlehosts.org-plain</code></a><br>
 </details>
+<!--
 <details>
 <summary><b>ss-4.googlehosts.org</b></summary>
 V2RAY-HTTP: <a href="ss-4.googlehosts.org-v2ray-http.jpg"><code>ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-4.googlehosts.org:2333/?plugin=v2ray-plugin%3Bhost%3Dss-4.googlehosts.org#ss-4.googlehosts.org-v2ray-http</code></a><br>
@@ -56,21 +59,28 @@ V2RAY-QUIC: <a href="ss-4.googlehosts.org-v2ray-quic.jpg"><code>ss://Y2hhY2hhMjA
 KCPTUN: <a href="ss-4.googlehosts.org-kcptun.jpg"><code>ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-4.googlehosts.org:2336/?plugin=kcptun%3Bcrypt%3Dsalsa20%3Bmode%3Dnormal%3Bmtu%3D1200%3Bparityshard%3D0%3Bdscp%3D46%3Bnocomp#ss-4.googlehosts.org-kcptun</code></a><br>
 PLAIN: <a href="ss-4.googlehosts.org-plain.jpg"><code>ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnb29nbGVob3N0cw@ss-4.googlehosts.org:2337#ss-4.googlehosts.org-plain</code></a><br>
 </details>
+-->
 
 ## Telegram MTProto
 - **We've dropped support for SOCKS5 proxies on March 4, 2019** due to continuous blockage by GFW.
 - Visit [status.googlehosts.org](https://status.googlehosts.org) for server online status. **You might be unable to view the page if your browser doesn't support TLS 1.3.**
 - Server #6 and #7 are optimized for users in mainland China (please note that **these two servers might use our relay servers located in mainland China**), while server #8 and #9 are optimized for users in Iran.  
-- Clicking the link below should bring up Telegram client and import the proxy automatically; you can also copy the link to any chat and click it there. But, if you do have to configure manually: proxy type "MTProto", hostname is one of the lines below (`tg-*.googlehosts.org`), port `2335`, secret `11420F158FF9E8453BD7D082E2CDCEEA`.
+- Clicking the link below should bring up Telegram client and import the proxy automatically; you can also copy the link to any chat and click it there. But, if you do have to configure manually: proxy type "MTProto", hostname is one of the lines below (`tg-*.googlehosts.org`), port `2335`, secret `ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc`.
 
-[tg-1.googlehosts.org](https://t.me/proxy?server=tg-1.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
-[tg-2.googlehosts.org](https://t.me/proxy?server=tg-2.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
-[tg-3.googlehosts.org](https://t.me/proxy?server=tg-3.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
-[tg-4.googlehosts.org](https://t.me/proxy?server=tg-4.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
-[tg-5.googlehosts.org](https://t.me/proxy?server=tg-5.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
-[tg-6.googlehosts.org](https://t.me/proxy?server=tg-6.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
-[tg-7.googlehosts.org](https://t.me/proxy?server=tg-7.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
-[tg-7-b.googlehosts.org](https://t.me/proxy?server=tg-7-b.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
-[tg-8.googlehosts.org](https://t.me/proxy?server=tg-8.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
-[tg-9.googlehosts.org](https://t.me/proxy?server=tg-9.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
-[tg-10.googlehosts.org](https://t.me/proxy?server=tg-10.googlehosts.org&port=2335&secret=11420F158FF9E8453BD7D082E2CDCEEA)  
+<!--
+[tg-1.googlehosts.org](https://t.me/proxy?server=tg-1.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+-->
+[tg-2.googlehosts.org](https://t.me/proxy?server=tg-2.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-3.googlehosts.org](https://t.me/proxy?server=tg-3.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-4.googlehosts.org](https://t.me/proxy?server=tg-4.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-5.googlehosts.org](https://t.me/proxy?server=tg-5.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+<!--
+[tg-6.googlehosts.org](https://t.me/proxy?server=tg-6.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+-->
+[tg-7.googlehosts.org](https://t.me/proxy?server=tg-7.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-7-b.googlehosts.org](https://t.me/proxy?server=tg-7-b.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+<!--
+[tg-8.googlehosts.org](https://t.me/proxy?server=tg-8.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+-->
+[tg-9.googlehosts.org](https://t.me/proxy?server=tg-9.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-10.googlehosts.org](https://t.me/proxy?server=tg-10.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
