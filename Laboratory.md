@@ -65,22 +65,22 @@ PLAIN: <a href="ss-4.googlehosts.org-plain.jpg"><code>ss://Y2hhY2hhMjAtaWV0Zi1wb
 - **We've dropped support for SOCKS5 proxies on March 4, 2019** due to continuous blockage by GFW.
 - Visit [status.googlehosts.org](https://status.googlehosts.org) for server online status. **You might be unable to view the page if your browser doesn't support TLS 1.3.**
 - Server #6 and #7 are optimized for users in mainland China (please note that **these two servers might use our relay servers located in mainland China**), while server #8 and #9 are optimized for users in Iran.  
-- Clicking the link below should bring up Telegram client and import the proxy automatically; you can also copy the link to any chat and click it there. But, if you do have to configure manually: proxy type "MTProto", hostname is one of the lines below (`tg-*.googlehosts.org`), port `2335`, secret `ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc`.
+- Clicking the link below should bring up Telegram client and import the proxy automatically; you can also copy the link to any chat and click it there. But, if you do have to configure manually: proxy type "MTProto", hostname is one of the lines below (`tg-*.googlehosts.org`), port `2335`, secret `7hFCDxWP-ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc`.
 
 <!--
-[tg-1.googlehosts.org](https://t.me/proxy?server=tg-1.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-1.googlehosts.org](https://t.me/proxy?server=tg-1.googlehosts.org&port=2335&secret=7hFCDxWP-ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
 -->
-[tg-2.googlehosts.org](https://t.me/proxy?server=tg-2.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
-[tg-3.googlehosts.org](https://t.me/proxy?server=tg-3.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
-[tg-4.googlehosts.org](https://t.me/proxy?server=tg-4.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
-[tg-5.googlehosts.org](https://t.me/proxy?server=tg-5.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-2.googlehosts.org](https://t.me/proxy?server=tg-2.googlehosts.org&port=2335&secret=7hFCDxWP-ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-3.googlehosts.org](https://t.me/proxy?server=tg-3.googlehosts.org&port=2335&secret=7hFCDxWP-ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-4.googlehosts.org](https://t.me/proxy?server=tg-4.googlehosts.org&port=2335&secret=7hFCDxWP-ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-5.googlehosts.org](https://t.me/proxy?server=tg-5.googlehosts.org&port=2335&secret=7hFCDxWP-ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
 <!--
-[tg-6.googlehosts.org](https://t.me/proxy?server=tg-6.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-6.googlehosts.org](https://t.me/proxy?server=tg-6.googlehosts.org&port=2335&secret=7hFCDxWP-ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
 -->
-[tg-7.googlehosts.org](https://t.me/proxy?server=tg-7.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
-[tg-7-b.googlehosts.org](https://t.me/proxy?server=tg-7-b.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-7.googlehosts.org](https://t.me/proxy?server=tg-7.googlehosts.org&port=2335&secret=7hFCDxWP-ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-7-b.googlehosts.org](https://t.me/proxy?server=tg-7-b.googlehosts.org&port=2335&secret=7hFCDxWP-ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
 <!--
-[tg-8.googlehosts.org](https://t.me/proxy?server=tg-8.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-8.googlehosts.org](https://t.me/proxy?server=tg-8.googlehosts.org&port=2335&secret=7hFCDxWP-ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
 -->
-[tg-9.googlehosts.org](https://t.me/proxy?server=tg-9.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
-[tg-10.googlehosts.org](https://t.me/proxy?server=tg-10.googlehosts.org&port=2335&secret=ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-9.googlehosts.org](https://t.me/proxy?server=tg-9.googlehosts.org&port=2335&secret=7hFCDxWP-ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
+[tg-10.googlehosts.org](https://t.me/proxy?server=tg-10.googlehosts.org&port=2335&secret=7hFCDxWP-ehFO9fQguLNzup0Zy0xMC5nb29nbGVob3N0cy5vcmc)  
