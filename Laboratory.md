@@ -1,4 +1,4 @@
-# **Due to economic reasons, all shadowsocks server will be offline at the end of September. The anti-pollution DNS and Telegram MTProto will be offline on April 1, 2020. Thanks for your support.**
+# **Due to economic reasons, all shadowsocks server anti-pollution DNS and Telegram MTProto will be offline on April 1, 2020. Thanks for your support.**
 
 # NOTICE
 All services provided on this page are for experimental purposes only. We provide them **WITHOUT ANY WARRANTY**, **ESPECIALLY WARRANTY OF CONNECTION SPEED OR AVAILABILITY**. Commercial use of any kind is also prohibited. Please credit us properly when sharing. Your usage must obey the law of United States and People's Republic of China. **BY USING OUR SERVICE YOU ACKNOWLEDGE AND AGREE TO FOLLOW THIS CLAUSE**.
